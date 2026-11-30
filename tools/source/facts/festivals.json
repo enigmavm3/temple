@@ -1,0 +1,868 @@
+{
+  "_說明": "台灣民間歲時節俗與神明紀念日。月份為 null 且日為數字表示每月規則，初一、十五、初二、十六各一筆；last 表示該農曆月最後一天。節氣依中文名稱對應，不存日期；閏月由程式處理。同日節俗與聖誕分列。來源為文化資料出處，非產品合作關係。",
+  "items": [
+    {
+      "id": "spring_festival",
+      "kind": "festival",
+      "name": "春節",
+      "lunar_month": 1,
+      "lunar_day": 1,
+      "solar_term": null,
+      "deity_id": null,
+      "note": "農曆正月初一是新年的開始，民間習俗有向親友拜年、走春及祭祖。家人分享年菜與年節點心，在相聚與互道新年問候中迎接新歲。",
+      "sources": [
+        "https://www.taiwan.net.tw/m1.aspx?sNo=0001020"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "lantern_festival",
+      "kind": "festival",
+      "name": "元宵節",
+      "lunar_month": 1,
+      "lunar_day": 15,
+      "solar_term": null,
+      "deity_id": null,
+      "note": "正月十五是元宵節，也稱上元節或小過年。民間有吃湯圓、提燈籠、賞花燈及猜燈謎的習俗，各地也發展出不同的節慶表演與活動。",
+      "sources": [
+        "https://www.th.gov.tw/Epaper_Content/237/10008/",
+        "https://twh.boch.gov.tw/taiwan_non_material/intro.aspx?id=752&lang=zh_tw"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "first_tooth",
+      "kind": "festival",
+      "name": "頭牙",
+      "lunar_month": 2,
+      "lunar_day": 2,
+      "solar_term": null,
+      "deity_id": "tudigong",
+      "note": "農曆二月初二稱為頭牙，是一年做牙習俗的重要起點。商家準備供品祭拜土地公，部分也安排聚餐，與一起工作的夥伴分享節日餐食。",
+      "sources": [
+        "https://www.th.gov.tw/Epaper_Content/237/9092/",
+        "https://www.th.gov.tw/Epaper_Content/237/7762/"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "dragon_boat_festival",
+      "kind": "festival",
+      "name": "端午節",
+      "lunar_month": 5,
+      "lunar_day": 5,
+      "solar_term": null,
+      "deity_id": null,
+      "note": "五月初五是端午節，民間常以包粽子、吃粽子及觀看龍舟競渡過節。相傳部分習俗與屈原故事有關，不同地區的粽子與競渡形式各有特色。",
+      "sources": [
+        "https://www.taiwan.net.tw/m1.aspx?sNo=0001020",
+        "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020095"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "qixi_festival",
+      "kind": "festival",
+      "name": "七夕",
+      "lunar_month": 7,
+      "lunar_day": 7,
+      "solar_term": null,
+      "deity_id": null,
+      "note": "七月初七是七夕，相傳牛郎與織女在這天相會。台灣民間另有祭七娘媽、拜床母的習俗，部分地方舉行做十六歲儀式，紀念孩子成長。",
+      "sources": [
+        "https://nit.immigration.gov.tw/Multicultural/Detail/1000013",
+        "https://web.arte.gov.tw/traditionalopera/4/list.htm"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "ghost_festival",
+      "kind": "festival",
+      "name": "中元節",
+      "lunar_month": 7,
+      "lunar_day": 15,
+      "solar_term": null,
+      "deity_id": null,
+      "note": "七月十五是中元節，民間有準備飯菜、水果等供品進行普渡的習俗，表達對亡者的追念。各地普渡也可能分散在七月不同日子舉行。",
+      "sources": [
+        "https://www.taiwan.net.tw/m1.aspx?sNo=0001020"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "mid_autumn_festival",
+      "kind": "festival",
+      "name": "中秋節",
+      "lunar_month": 8,
+      "lunar_day": 15,
+      "solar_term": null,
+      "deity_id": null,
+      "note": "八月十五是中秋節，民間常與家人賞月、分享月餅和柚子，也有拜月與祭土地公的習俗。近代親友相約烤肉，亦成為台灣常見的過節方式。",
+      "sources": [
+        "https://www.taiwan.net.tw/m1.aspx?sNo=0001020"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "double_ninth",
+      "kind": "festival",
+      "name": "重陽節",
+      "lunar_month": 9,
+      "lunar_day": 9,
+      "solar_term": null,
+      "deity_id": null,
+      "note": "九月初九是重陽節，傳統有登高與吃糕的習俗。民間也會準備糕點祭祖，在秋日追念先人；不同家庭保留的節日活動與餐食各有差異。",
+      "sources": [
+        "https://dict.th.gov.tw/detailPage.aspx?ID=2449",
+        "https://sutian.moe.edu.tw/und-hani/su/5541/"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "lower_yuan",
+      "kind": "festival",
+      "name": "下元節",
+      "lunar_month": 10,
+      "lunar_day": 15,
+      "solar_term": null,
+      "deity_id": "sanguan",
+      "note": "十月十五是下元節，與上元、中元並稱三元節。民間有祭拜三界公的習俗，準備甜湯圓、麻粩或米粩等供品，向神明表達一年的感謝。",
+      "sources": [
+        "https://sutian.moe.edu.tw/zh-hant/su/239/"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "last_tooth",
+      "kind": "festival",
+      "name": "尾牙",
+      "lunar_month": 12,
+      "lunar_day": 16,
+      "solar_term": null,
+      "deity_id": "tudigong",
+      "note": "十二月十六是尾牙，民間以祭拜土地公與聚餐作為歲末習俗。傳統餐食可見潤餅和刈包，商家也常安排員工聚餐，感謝大家一年的辛勞。",
+      "sources": [
+        "https://www.th.gov.tw/Epaper_Content/237/7762/"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "sending_gods",
+      "kind": "festival",
+      "name": "送神",
+      "lunar_month": 12,
+      "lunar_day": 24,
+      "solar_term": null,
+      "deity_id": null,
+      "note": "十二月二十四是台灣常見的送神日，相傳灶神與諸神在歲末返回天庭。民間準備甜品等供品送神，這項習俗也是年節前的生活記憶。",
+      "sources": [
+        "https://kids.moa.gov.tw/view.php?func=solar&id=2",
+        "https://www.th.gov.tw/Epaper_Content/237/7577/"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "new_year_eve",
+      "kind": "festival",
+      "name": "除夕",
+      "lunar_month": 12,
+      "lunar_day": "last",
+      "solar_term": null,
+      "deity_id": null,
+      "note": "除夕是農曆十二月的最後一天，可能落在二十九或三十。民間有祭祖、家人圍爐吃年夜飯及守歲的習俗，在團聚中回顧一年並迎接新歲。",
+      "sources": [
+        "https://www.taiwan.net.tw/m1.aspx?sNo=0001020"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "monthly_first",
+      "kind": "festival",
+      "name": "每月初一",
+      "lunar_month": null,
+      "lunar_day": 1,
+      "solar_term": null,
+      "deity_id": null,
+      "note": "農曆每月初一是民間常見的例行祭拜日，有些家庭準備水果與其他供品敬拜土地公。各家的祭拜對象與方式不同，這是延續日常信仰的習俗。",
+      "sources": [
+        "https://dict.th.gov.tw/Print.aspx?ID=1443"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "monthly_fifteenth",
+      "kind": "festival",
+      "name": "每月十五",
+      "lunar_month": null,
+      "lunar_day": 15,
+      "solar_term": null,
+      "deity_id": null,
+      "note": "農曆每月十五是民間常見的例行祭拜日，有些家庭備供品敬拜土地公，另有拜門口的傳統。供品與祭拜方式依家庭及地方習慣而有所不同。",
+      "sources": [
+        "https://dict.th.gov.tw/Print.aspx?ID=1443",
+        "https://dict.th.gov.tw/detailPage.aspx?ID=1445"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "monthly_second_tooth",
+      "kind": "festival",
+      "name": "每月初二做牙",
+      "lunar_month": null,
+      "lunar_day": 2,
+      "solar_term": null,
+      "deity_id": "tudigong",
+      "note": "每月農曆初二是商家常見的做牙日，民間習慣準備供品祭拜土地公。這項習俗與商業生活相伴，二月初二另稱頭牙，具有年初的節俗意義。",
+      "sources": [
+        "https://www.th.gov.tw/Epaper_Content/237/7762/"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "monthly_sixteenth_tooth",
+      "kind": "festival",
+      "name": "每月十六做牙",
+      "lunar_month": null,
+      "lunar_day": 16,
+      "solar_term": null,
+      "deity_id": "tudigong",
+      "note": "每月農曆十六是商家常見的做牙日，民間習慣備供品向土地公致敬。十二月十六另稱尾牙，常與歲末聚餐相連，各店家的做法並不完全相同。",
+      "sources": [
+        "https://www.th.gov.tw/Epaper_Content/237/7762/"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "start_spring",
+      "kind": "solar_term",
+      "name": "立春",
+      "lunar_month": null,
+      "lunar_day": null,
+      "solar_term": "立春",
+      "deity_id": null,
+      "note": "立春標示春季開始，台灣部分地方保有迎春牛、摸春牛的民間習俗。春牛造型與迎春活動延續農耕文化，實際活動有時也安排在元宵前後。",
+      "sources": [
+        "https://www.th.gov.tw/Epaper_Content/237/7203/"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "pure_brightness",
+      "kind": "solar_term",
+      "name": "清明",
+      "lunar_month": null,
+      "lunar_day": null,
+      "solar_term": "清明",
+      "deity_id": null,
+      "note": "清明是節氣，也是民間掃墓祭祖的重要時節。家族常在前後相約祭掃，並準備潤餅等應節食物；各地掃墓時間與餐食習慣有所不同。",
+      "sources": [
+        "https://kids.moa.gov.tw/theme_data.php?id=199&sub_theme=A01&theme=kids_learning"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "summer_solstice",
+      "kind": "solar_term",
+      "name": "夏至",
+      "lunar_month": null,
+      "lunar_day": null,
+      "solar_term": "夏至",
+      "deity_id": null,
+      "note": "夏至是北半球白晝最長的節氣，民間有夏至吃麵的說法，與早年新麥收成後嘗新的習慣相連。台灣也有以這項節令飲食文化介紹在地麵食的活動。",
+      "sources": [
+        "https://www.tainan.gov.tw/News_Content.aspx?n=13371&s=8644169&sms=9749"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "winter_solstice",
+      "kind": "solar_term",
+      "name": "冬至",
+      "lunar_month": null,
+      "lunar_day": null,
+      "solar_term": "冬至",
+      "deity_id": null,
+      "note": "冬至也稱冬節，台灣民間常搓湯圓、吃冬節圓，並準備湯圓與飯菜祭拜神明和祖先。家人一起製作或分享應節食物，是常見的過節方式。",
+      "sources": [
+        "https://dict.th.gov.tw/detailPage.aspx?Ca=196&ID=2451",
+        "https://dict.th.gov.tw/detailPage.aspx?Ca=312&ID=1512"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "tudigong_birthday",
+      "kind": "birthday",
+      "name": "土地公聖誕",
+      "lunar_month": 2,
+      "lunar_day": 2,
+      "solar_term": null,
+      "deity_id": "tudigong",
+      "note": "二月初二是民間常見的土地公聖誕，亦稱伯公生。信眾備供品祝壽，與頭牙習俗相連；另有八月十五祝壽的傳統，各地保留不同日期。",
+      "sources": [
+        "https://lungshan.org.tw/tw/02_3_birthday.php",
+        "https://www.nkstemple.org.tw/worship1a.html"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "mazu_birthday",
+      "kind": "birthday",
+      "name": "媽祖聖誕",
+      "lunar_month": 3,
+      "lunar_day": 23,
+      "solar_term": null,
+      "deity_id": "mazu",
+      "note": "三月二十三是民間常見的媽祖聖誕，信眾以祝壽祭典表達敬意。農曆三月也常見進香活動，但各地進香和遶境的日期不一定是聖誕當天。",
+      "sources": [
+        "https://lungshan.org.tw/tw/02_3_birthday.php",
+        "https://web.arte.gov.tw/traditionalopera/4/list.htm"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "guanyin_birthday",
+      "kind": "birthday",
+      "name": "觀音聖誕",
+      "lunar_month": 2,
+      "lunar_day": 19,
+      "solar_term": null,
+      "deity_id": "guanyin",
+      "note": "二月十九是民間常見的觀世音菩薩聖誕，信眾以禮拜及祝壽紀念。六月十九與九月十九另有成道、出家紀念，三個日子的意義各不相同。",
+      "sources": [
+        "https://lungshan.org.tw/tw/02_3_birthday.php",
+        "https://web.arte.gov.tw/traditionalopera/4/list.htm"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "xuantian_birthday",
+      "kind": "birthday",
+      "name": "玄天上帝聖誕",
+      "lunar_month": 3,
+      "lunar_day": 3,
+      "solar_term": null,
+      "deity_id": "xuantian",
+      "note": "三月初三是民間常見的玄天上帝聖誕，也稱上帝公生。信眾舉行祭典慶賀，部分地方在前後安排出巡活動，祭典時程各有地方傳承。",
+      "sources": [
+        "https://www.ht.org.tw/religion72.htm",
+        "https://web.arte.gov.tw/traditionalopera/4/list.htm"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "guansheng_birthday",
+      "kind": "birthday",
+      "name": "關聖帝君聖誕",
+      "lunar_month": 6,
+      "lunar_day": 24,
+      "solar_term": null,
+      "deity_id": "guansheng",
+      "note": "六月二十四是民間常見的關聖帝君聖誕，信眾舉行祝壽禮儀表達敬意。這天紀念關帝的信仰傳承，與正月十三的飛昇紀念分別看待。",
+      "sources": [
+        "https://lungshan.org.tw/tw/02_3_birthday.php",
+        "https://www.ht.org.tw/religion72.htm"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "nezha_birthday",
+      "kind": "birthday",
+      "name": "中壇元帥聖誕",
+      "lunar_month": 9,
+      "lunar_day": 9,
+      "solar_term": null,
+      "deity_id": "nezha",
+      "note": "九月初九是民間常見的中壇元帥聖誕，也稱太子爺生。信眾以祝壽禮儀慶賀，這裡紀念的是哪吒三太子，相關慶典依各地傳統安排。",
+      "sources": [
+        "https://www.ht.org.tw/religion72.htm"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "baosheng_birthday",
+      "kind": "birthday",
+      "name": "保生大帝聖誕",
+      "lunar_month": 3,
+      "lunar_day": 15,
+      "solar_term": null,
+      "deity_id": "baosheng",
+      "note": "三月十五是民間常見的保生大帝聖誕，也稱大道公生。信眾舉行祝壽祭典，部分地方在這段期間安排傳統戲曲演出，延續民間慶典文化。",
+      "sources": [
+        "https://www.ht.org.tw/religion72.htm",
+        "https://web.arte.gov.tw/traditionalopera/4/list.htm"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "wangmu_birthday",
+      "kind": "birthday",
+      "name": "瑤池金母聖誕",
+      "lunar_month": 7,
+      "lunar_day": 18,
+      "solar_term": null,
+      "deity_id": "wangmu",
+      "note": "七月十八是民間常見的瑤池金母聖誕，母娘信眾以祝壽禮儀表達敬意。這天是金母信仰的重要紀念日，各地的儀式與慶賀安排有所不同。",
+      "sources": [
+        "https://www.ht.org.tw/religion72.htm",
+        "https://www.tiandegong.com/paper/other_select_index.php?group_id=1069&title_id=13905"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "sanshan_birthday",
+      "kind": "birthday",
+      "name": "三山國王聖誕",
+      "lunar_month": 2,
+      "lunar_day": 25,
+      "solar_term": null,
+      "deity_id": "sanshan",
+      "note": "二月二十五是民間常見的三山國王祝壽日，部分地方舉行祭典與酬神戲。三山國王是三位神明的合稱，各王另有分別慶祝的地方傳統。",
+      "sources": [
+        "https://www.hakkatv.org.tw/news-detail/1624270967397976",
+        "https://web.arte.gov.tw/traditionalopera/4/list.htm"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "shennong_birthday",
+      "kind": "birthday",
+      "name": "神農大帝聖誕",
+      "lunar_month": 4,
+      "lunar_day": 26,
+      "solar_term": null,
+      "deity_id": "shennong",
+      "note": "四月二十六是民間常見的神農大帝聖誕，信眾以祝壽禮儀紀念。神農信仰與傳統農業生活相連，各地慶典另有自己的活動安排與傳承。",
+      "sources": [
+        "https://www.ht.org.tw/religion72.htm"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "qingshui_birthday",
+      "kind": "birthday",
+      "name": "清水祖師聖誕",
+      "lunar_month": 1,
+      "lunar_day": 6,
+      "solar_term": null,
+      "deity_id": "qingshui",
+      "note": "正月初六是民間常見的清水祖師聖誕，信眾在新春期間舉行祭典慶賀。部分地方的重要遶境另排在五月，與這天的聖誕紀念有所區別。",
+      "sources": [
+        "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=174",
+        "https://web.arte.gov.tw/traditionalopera/4/list.htm"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "yuhuang_birthday",
+      "kind": "birthday",
+      "name": "玉皇大帝聖誕",
+      "lunar_month": 1,
+      "lunar_day": 9,
+      "solar_term": null,
+      "deity_id": "yuhuang",
+      "note": "正月初九是民間常見的玉皇大帝聖誕，俗稱天公生。人們準備供品拜天公，表達對天公的敬意，家戶供桌與慶賀方式依地方傳統而異。",
+      "sources": [
+        "https://www.ht.org.tw/religion72.htm",
+        "https://www.taiwan.net.tw/m1.aspx?sNo=0001020"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "jigong_birthday",
+      "kind": "birthday",
+      "name": "濟公禪師聖誕",
+      "lunar_month": 2,
+      "lunar_day": 2,
+      "solar_term": null,
+      "deity_id": "jigong",
+      "note": "二月初二是台灣民間常見的濟公禪師聖誕，亦有濟公活佛的稱呼。信眾以祝壽禮儀慶賀，紀念濟公信仰，各地活動方式依自身傳承安排。",
+      "sources": [
+        "https://www.ht.org.tw/religion72.htm",
+        "https://web.arte.gov.tw/traditionalopera/4/list.htm"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "guangze_birthday",
+      "kind": "birthday",
+      "name": "廣澤尊王聖誕",
+      "lunar_month": 2,
+      "lunar_day": 22,
+      "solar_term": null,
+      "deity_id": "guangze",
+      "note": "二月二十二是民間常見的廣澤尊王聖誕，信眾舉行祝壽活動表達敬意。尊王也有保安尊王等稱呼，各地對信仰故事與祭典保留不同傳承。",
+      "sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=130000000031&indexCode=MOCCOLLECTIONS",
+        "https://jialiguangze.com/"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "kaitai_birthday",
+      "kind": "birthday",
+      "name": "開台聖王聖誕",
+      "lunar_month": 7,
+      "lunar_day": 14,
+      "solar_term": null,
+      "deity_id": "kaitai",
+      "note": "七月十四是民間紀念開台聖王鄭成功的聖誕日期之一，信眾與宗親舉行祝壽祭典。各地另有不同祭期，這裡採七月十四的聖誕傳統。",
+      "sources": [
+        "https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8766470"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "chenghuang_birthday",
+      "kind": "birthday",
+      "name": "城隍爺聖誕",
+      "lunar_month": 5,
+      "lunar_day": 13,
+      "solar_term": null,
+      "deity_id": "chenghuang",
+      "note": "五月十三是台灣部分城隍信仰採用的聖誕日，信眾以祝壽禮儀慶賀。城隍是各地的神職稱呼，各地城隍生日不一，並非全台共同日期。",
+      "sources": [
+        "https://lungshan.org.tw/tw/02_3_birthday.php",
+        "https://www.nkstemple.org.tw/worship1a.html"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "dizang_birthday",
+      "kind": "birthday",
+      "name": "地藏王菩薩聖誕",
+      "lunar_month": 7,
+      "lunar_day": "last",
+      "solar_term": null,
+      "deity_id": "dizang",
+      "note": "地藏王菩薩聖誕常記為七月三十，民間也有在七月最後一天慶祝的傳統。此處採月底規則，信眾以禮拜紀念；小月則在二十九日。",
+      "sources": [
+        "https://lungshan.org.tw/tw/02_3_birthday.php",
+        "https://www.ht.org.tw/religion72.htm"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "kaizhang_birthday",
+      "kind": "birthday",
+      "name": "開漳聖王聖誕",
+      "lunar_month": 2,
+      "lunar_day": 15,
+      "solar_term": null,
+      "deity_id": "kaizhang",
+      "note": "二月十五是民間慶祝開漳聖王聖誕的日期之一，信眾備供品祝壽，也有演戲酬神的習俗。另有二月十六祝壽的傳統，地方日期並不一致。",
+      "sources": [
+        "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/20.%E5%AE%9C%E8%98%AD%E7%B8%A3.pdf",
+        "https://catalog.digitalarchives.tw/item/00/65/9b/b4.html"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "jiutianxuannu_birthday",
+      "kind": "birthday",
+      "name": "九天玄女聖誕",
+      "lunar_month": 8,
+      "lunar_day": 18,
+      "solar_term": null,
+      "deity_id": "jiutianxuannu",
+      "note": "八月十八是台灣民間慶祝九天玄女聖誕的日期之一，信眾以祝壽禮儀致敬。另有二月十五等傳統，聖誕與其他紀念日的稱法也有差異。",
+      "sources": [
+        "https://www.tiandegong.com/paper/other_select_index.php?group_id=1069&title_id=13905",
+        "https://www.desingtemple.com.tw/godbithday.html"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "ludongbin_birthday",
+      "kind": "birthday",
+      "name": "孚佑帝君聖誕",
+      "lunar_month": 4,
+      "lunar_day": 14,
+      "solar_term": null,
+      "deity_id": "ludongbin",
+      "note": "四月十四是民間常見的孚佑帝君聖誕，紀念的神明是呂洞賓，也常稱呂祖。信眾透過祝壽禮儀表達敬意，延續民間對呂祖的信仰傳承。",
+      "sources": [
+        "https://www.ht.org.tw/religion72.htm",
+        "https://web.arte.gov.tw/traditionalopera/4/list.htm"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "linshui_birthday",
+      "kind": "birthday",
+      "name": "臨水夫人聖誕",
+      "lunar_month": 1,
+      "lunar_day": 15,
+      "solar_term": null,
+      "deity_id": "linshui",
+      "note": "正月十五是民間常見的臨水夫人陳靖姑聖誕，信眾以祝壽及進香活動紀念。這裡指陳靖姑的慶祝日，三奶夫人合祀中的其他神明另有傳統。",
+      "sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=273275&indexCode=Culture_Object",
+        "https://www.gtainanmazu.org.tw/?act=menuinfo&cmd=detail&mi_id=20211029007&ml_id=20211026030"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "zhaogongming_birthday",
+      "kind": "birthday",
+      "name": "趙公明聖誕",
+      "lunar_month": 3,
+      "lunar_day": 15,
+      "solar_term": null,
+      "deity_id": "zhaogongming",
+      "note": "三月十五是民間常見的趙公明聖誕，亦稱玄壇元帥或武財神聖誕。信眾以祝壽禮儀致敬，這裡專指趙公明，其他財神各有自己的紀念傳統。",
+      "sources": [
+        "https://www.ftg.org.tw/autopage_detail/3/27"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "zhusheng_birthday",
+      "kind": "birthday",
+      "name": "註生娘娘聖誕",
+      "lunar_month": 3,
+      "lunar_day": 20,
+      "solar_term": null,
+      "deity_id": "zhusheng",
+      "note": "三月二十是民間常見的註生娘娘聖誕，信眾以祭拜與祝壽禮儀紀念。各地對娘娘身分與故事有不同傳承，這裡採通行的註生娘娘稱呼。",
+      "sources": [
+        "https://lungshan.org.tw/tw/02_3_birthday.php",
+        "https://web.arte.gov.tw/traditionalopera/4/list.htm"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "wenchang_birthday",
+      "kind": "birthday",
+      "name": "文昌帝君聖誕",
+      "lunar_month": 2,
+      "lunar_day": 3,
+      "solar_term": null,
+      "deity_id": "wenchang",
+      "note": "二月初三是民間常見的文昌帝君聖誕，信眾以祝壽禮儀表達敬意。這裡紀念梓潼帝君，與同受民間敬重的魁星分列，各有自己的聖誕日。",
+      "sources": [
+        "https://lungshan.org.tw/tw/02_3_birthday.php",
+        "https://www.ht.org.tw/religion72.htm"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "huye_birthday",
+      "kind": "birthday",
+      "name": "虎爺聖誕",
+      "lunar_month": 6,
+      "lunar_day": 6,
+      "solar_term": null,
+      "deity_id": "huye",
+      "note": "六月初六是民間常見的虎爺聖誕，信眾在這天祝壽致敬。虎爺常被奉祀在神桌下方，各地虎將軍的稱呼、供品和慶祝日期仍有不同傳統。",
+      "sources": [
+        "https://www.ftg.org.tw/autopage_detail/3/80",
+        "https://www.nkstemple.org.tw/worship1a.html"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "kuixing_birthday",
+      "kind": "birthday",
+      "name": "魁星聖誕",
+      "lunar_month": 7,
+      "lunar_day": 7,
+      "solar_term": null,
+      "deity_id": "kuixing",
+      "note": "七月初七是民間常見的魁星聖誕，亦有大魁星君、魁斗星君等稱呼。信眾在七夕這天祝壽紀念，魁星與文昌帝君各有獨立的信仰稱號。",
+      "sources": [
+        "https://lungshan.org.tw/tw/02_3_birthday.php",
+        "https://www.ht.org.tw/religion72.htm"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "yuelao_birthday",
+      "kind": "birthday",
+      "name": "月老聖誕",
+      "lunar_month": 8,
+      "lunar_day": 15,
+      "solar_term": null,
+      "deity_id": "yuelao",
+      "note": "八月十五是民間常見的月下老人聖誕，與中秋節同日。信眾在這天祭拜祝壽，表達對月老的敬意，也延續民間以月老談論姻緣的文化。",
+      "sources": [
+        "https://lungshan.org.tw/tw/02_3_birthday.php"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "huatuo_birthday",
+      "kind": "birthday",
+      "name": "華佗仙師聖誕",
+      "lunar_month": 4,
+      "lunar_day": 18,
+      "solar_term": null,
+      "deity_id": "huatuo",
+      "note": "四月十八是民間常見的華佗仙師聖誕，信眾以祭拜及祝壽禮儀紀念。仙師之名也有華陀的寫法，這項信仰與保生大帝分別保有自己的傳承。",
+      "sources": [
+        "https://lungshan.org.tw/tw/02_3_birthday.php"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "wangye_li_birthday",
+      "kind": "birthday",
+      "name": "李府千歲聖誕",
+      "lunar_month": 4,
+      "lunar_day": 26,
+      "solar_term": null,
+      "deity_id": "wangye",
+      "note": "這天是五府千歲傳統中李府千歲的聖誕，民間以祝壽祭典表達敬意。五府各有自己的紀念日，這個日期不代表所有姓氏王爺的共同生日。",
+      "sources": [
+        "https://www.nkstemple.org.tw/worship1a.html"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "wangye_chi_birthday",
+      "kind": "birthday",
+      "name": "池府千歲聖誕",
+      "lunar_month": 6,
+      "lunar_day": 18,
+      "solar_term": null,
+      "deity_id": "wangye",
+      "note": "這天是五府千歲傳統中池府千歲的聖誕，民間以祝壽祭典表達敬意。五府各有自己的紀念日，這個日期不代表所有姓氏王爺的共同生日。",
+      "sources": [
+        "https://www.nkstemple.org.tw/worship1a.html"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "wangye_wu_birthday",
+      "kind": "birthday",
+      "name": "吳府千歲聖誕",
+      "lunar_month": 9,
+      "lunar_day": 15,
+      "solar_term": null,
+      "deity_id": "wangye",
+      "note": "這天是五府千歲傳統中吳府千歲的聖誕，民間以祝壽祭典表達敬意。五府各有自己的紀念日，這個日期不代表所有姓氏王爺的共同生日。",
+      "sources": [
+        "https://www.nkstemple.org.tw/worship1a.html"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "wangye_zhu_birthday",
+      "kind": "birthday",
+      "name": "朱府千歲聖誕",
+      "lunar_month": 8,
+      "lunar_day": 15,
+      "solar_term": null,
+      "deity_id": "wangye",
+      "note": "這天是五府千歲傳統中朱府千歲的聖誕，民間以祝壽祭典表達敬意。五府各有自己的紀念日，這個日期不代表所有姓氏王爺的共同生日。",
+      "sources": [
+        "https://www.nkstemple.org.tw/worship1a.html"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "wangye_fan_birthday",
+      "kind": "birthday",
+      "name": "范府千歲聖誕",
+      "lunar_month": 4,
+      "lunar_day": 27,
+      "solar_term": null,
+      "deity_id": "wangye",
+      "note": "這天是五府千歲傳統中范府千歲的聖誕，民間以祝壽祭典表達敬意。五府各有自己的紀念日，這個日期不代表所有姓氏王爺的共同生日。",
+      "sources": [
+        "https://www.nkstemple.org.tw/worship1a.html"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "sanguan_heaven_birthday",
+      "kind": "birthday",
+      "name": "天官大帝聖誕",
+      "lunar_month": 1,
+      "lunar_day": 15,
+      "solar_term": null,
+      "deity_id": "sanguan",
+      "note": "這天是三官大帝中天官大帝的聖誕，民間以祭拜和祝壽禮儀紀念。三官是天官、地官與水官的合稱，各有紀念日期，也有合祀三界公的傳統。",
+      "sources": [
+        "https://lungshan.org.tw/tw/02_3_birthday.php",
+        "https://www.ht.org.tw/religion72.htm",
+        "https://www.ey.gov.tw/state/181E881F469CCF98/f03f96de-350e-47ec-acf6-5cff9bc7cd65"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "sanguan_earth_birthday",
+      "kind": "birthday",
+      "name": "地官大帝聖誕",
+      "lunar_month": 7,
+      "lunar_day": 15,
+      "solar_term": null,
+      "deity_id": "sanguan",
+      "note": "這天是三官大帝中地官大帝的聖誕，民間以祭拜和祝壽禮儀紀念。三官是天官、地官與水官的合稱，各有紀念日期，也有合祀三界公的傳統。",
+      "sources": [
+        "https://lungshan.org.tw/tw/02_3_birthday.php",
+        "https://www.ht.org.tw/religion72.htm",
+        "https://www.ey.gov.tw/state/181E881F469CCF98/f03f96de-350e-47ec-acf6-5cff9bc7cd65"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "sanguan_water_birthday",
+      "kind": "birthday",
+      "name": "水官大帝聖誕",
+      "lunar_month": 10,
+      "lunar_day": 15,
+      "solar_term": null,
+      "deity_id": "sanguan",
+      "note": "這天是三官大帝中水官大帝的聖誕，民間以祭拜和祝壽禮儀紀念。三官是天官、地官與水官的合稱，各有紀念日期，也有合祀三界公的傳統。",
+      "sources": [
+        "https://lungshan.org.tw/tw/02_3_birthday.php",
+        "https://www.ht.org.tw/religion72.htm",
+        "https://www.ey.gov.tw/state/181E881F469CCF98/f03f96de-350e-47ec-acf6-5cff9bc7cd65"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "guanyin_enlightenment",
+      "kind": "birthday",
+      "name": "觀音成道紀念",
+      "lunar_month": 6,
+      "lunar_day": 19,
+      "solar_term": null,
+      "deity_id": "guanyin",
+      "note": "六月十九是觀世音菩薩成道紀念日，民間信眾在這天禮拜觀音，表達敬意。此日紀念成道傳統，與二月十九聖誕、九月十九出家紀念分列。",
+      "sources": [
+        "https://lungshan.org.tw/tw/02_3_birthday.php"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "guanyin_renunciation",
+      "kind": "birthday",
+      "name": "觀音出家紀念",
+      "lunar_month": 9,
+      "lunar_day": 19,
+      "solar_term": null,
+      "deity_id": "guanyin",
+      "note": "九月十九是觀世音菩薩出家紀念日，民間信眾透過禮拜表達敬意。這是觀音信仰的三個常見紀念日之一，與聖誕及成道日有不同意義。",
+      "sources": [
+        "https://lungshan.org.tw/tw/02_3_birthday.php"
+      ],
+      "confidence": "有來源"
+    },
+    {
+      "id": "mazu_ascension",
+      "kind": "birthday",
+      "name": "媽祖飛昇紀念",
+      "lunar_month": 9,
+      "lunar_day": 9,
+      "solar_term": null,
+      "deity_id": "mazu",
+      "note": "九月初九是民間常見的媽祖飛昇紀念日，相傳與媽祖得道的故事有關。信眾以祭典或誦經紀念，與三月二十三聖誕分列，活動依地方傳承安排。",
+      "sources": [
+        "https://web.arte.gov.tw/traditionalopera/4/list.htm",
+        "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/14.%E5%98%89%E7%BE%A9%E7%B8%A3.pdf"
+      ],
+      "confidence": "有來源"
+    }
+  ]
+}

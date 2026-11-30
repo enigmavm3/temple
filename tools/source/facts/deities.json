@@ -1,0 +1,1554 @@
+[
+  {
+    "id": "tudigong",
+    "name": "土地公",
+    "aliases": [
+      "福德正神",
+      "土地伯公",
+      "伯公",
+      "土地神"
+    ],
+    "domain": [
+      "家宅平安",
+      "生意順遂",
+      "農作豐收"
+    ],
+    "tagline": "親切白鬚的土地公坐鎮小殿，像長輩守望日常生活",
+    "plaque": "澤被蒼生",
+    "hall_features": [
+      "白鬚長者的親切面容",
+      "手持元寶與柺杖的造型",
+      "神桌下另有小虎爺"
+    ],
+    "customs": [
+      "信眾習慣初二、十六做牙",
+      "農曆二月初二祝壽"
+    ],
+    "birthday_lunar": {
+      "status": "所查來源採此日",
+      "dates": [
+        {
+          "month": 2,
+          "day": 2,
+          "tradition": "龍山寺、旗山玉皇宮",
+          "sources": [
+            "https://lungshan.org.tw/tw/02_3_birthday.php",
+            "https://kishangod.org.tw/?act=menuinfo&ml_id=20240510009"
+          ],
+          "note": "採二月初二；八月十五另有祝壽傳統，本次未逐一查證"
+        }
+      ]
+    },
+    "sources": [
+      "https://lungshan.org.tw/tw/02_2_14_gods.php",
+      "https://lungshan.org.tw/tw/02_3_birthday.php",
+      "https://kishangod.org.tw/?act=menuinfo&ml_id=20240510009",
+      "https://www.goodness.org.tw/activity_a.php",
+      "https://www.tiangong-temple.org.tw/tw/about/gods",
+      "https://dict.th.gov.tw/detailPage.aspx?ID=1701",
+      "https://cloud.hakka.gov.tw/Attachment/1/112191358271.pdf",
+      "https://www.museum.ntpc.gov.tw/xmdoc/cont?sid=0I127462027647792262&xsmsid=0I127460277080695593"
+    ],
+    "notes": "二月初二、八月十五均有廟方直接列為聖誕／千秋；不以單一全台日期覆蓋地方傳統。"
+  },
+  {
+    "id": "wangye",
+    "name": "王爺",
+    "aliases": [
+      "千歲爺",
+      "王爺公"
+    ],
+    "domain": [
+      "合境平安",
+      "消災解厄"
+    ],
+    "tagline": "五位王爺並坐守望鄉里，王船旁的殿堂莊重而有序",
+    "plaque": "威靈顯赫",
+    "hall_features": [
+      "五府千歲五尊並坐",
+      "官帽與蟒袍的群像",
+      "殿旁陳列王船模型",
+      "空白令旗呼應代天巡狩意象"
+    ],
+    "customs": [
+      "相傳王爺代天巡狩，不少地方有迎王、送王船的習俗",
+      "五府千歲指李、池、吳、朱、范五位王爺"
+    ],
+    "birthday_lunar": {
+      "status": "多尊合祀，各有聖誕",
+      "dates": [
+        {
+          "month": 4,
+          "day": 26,
+          "tradition": "",
+          "sources": [
+            "https://www.nkstemple.org.tw/worship1a.html",
+            "https://www.nkstemple.org.tw/monument3a.html",
+            "https://tcmb.culture.tw/zh-tw/detail?id=105000041838&indexCode=MOCCOLLECTIONS",
+            "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=113",
+            "https://www.oac.gov.tw/filedownload?file=imagelist%2F202512041519400.pdf&filedisplay=%E7%8E%8B%E8%88%B9%E5%86%8D%E7%8F%BE%E2%80%94%E8%87%BA%E7%81%A3%E5%82%B3%E7%B5%B1%E7%A6%8F%E8%88%B9%E5%BC%8F%E9%80%A0%E8%88%B9%E5%9C%96%E8%AD%9C_compressed.pdf&flag=doc"
+          ],
+          "note": "本殿五府版本：李府千歲"
+        },
+        {
+          "month": 6,
+          "day": 18,
+          "tradition": "",
+          "sources": [
+            "https://www.nkstemple.org.tw/worship1a.html",
+            "https://www.nkstemple.org.tw/monument3a.html",
+            "https://tcmb.culture.tw/zh-tw/detail?id=105000041838&indexCode=MOCCOLLECTIONS",
+            "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=113",
+            "https://www.oac.gov.tw/filedownload?file=imagelist%2F202512041519400.pdf&filedisplay=%E7%8E%8B%E8%88%B9%E5%86%8D%E7%8F%BE%E2%80%94%E8%87%BA%E7%81%A3%E5%82%B3%E7%B5%B1%E7%A6%8F%E8%88%B9%E5%BC%8F%E9%80%A0%E8%88%B9%E5%9C%96%E8%AD%9C_compressed.pdf&flag=doc"
+          ],
+          "note": "本殿五府版本：池府千歲"
+        },
+        {
+          "month": 9,
+          "day": 15,
+          "tradition": "",
+          "sources": [
+            "https://www.nkstemple.org.tw/worship1a.html",
+            "https://www.nkstemple.org.tw/monument3a.html",
+            "https://tcmb.culture.tw/zh-tw/detail?id=105000041838&indexCode=MOCCOLLECTIONS",
+            "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=113",
+            "https://www.oac.gov.tw/filedownload?file=imagelist%2F202512041519400.pdf&filedisplay=%E7%8E%8B%E8%88%B9%E5%86%8D%E7%8F%BE%E2%80%94%E8%87%BA%E7%81%A3%E5%82%B3%E7%B5%B1%E7%A6%8F%E8%88%B9%E5%BC%8F%E9%80%A0%E8%88%B9%E5%9C%96%E8%AD%9C_compressed.pdf&flag=doc"
+          ],
+          "note": "本殿五府版本：吳府千歲"
+        },
+        {
+          "month": 8,
+          "day": 15,
+          "tradition": "",
+          "sources": [
+            "https://www.nkstemple.org.tw/worship1a.html",
+            "https://www.nkstemple.org.tw/monument3a.html",
+            "https://tcmb.culture.tw/zh-tw/detail?id=105000041838&indexCode=MOCCOLLECTIONS",
+            "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=113",
+            "https://www.oac.gov.tw/filedownload?file=imagelist%2F202512041519400.pdf&filedisplay=%E7%8E%8B%E8%88%B9%E5%86%8D%E7%8F%BE%E2%80%94%E8%87%BA%E7%81%A3%E5%82%B3%E7%B5%B1%E7%A6%8F%E8%88%B9%E5%BC%8F%E9%80%A0%E8%88%B9%E5%9C%96%E8%AD%9C_compressed.pdf&flag=doc"
+          ],
+          "note": "本殿五府版本：朱府千歲"
+        },
+        {
+          "month": 4,
+          "day": 27,
+          "tradition": "",
+          "sources": [
+            "https://www.nkstemple.org.tw/worship1a.html",
+            "https://www.nkstemple.org.tw/monument3a.html",
+            "https://tcmb.culture.tw/zh-tw/detail?id=105000041838&indexCode=MOCCOLLECTIONS",
+            "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=113",
+            "https://www.oac.gov.tw/filedownload?file=imagelist%2F202512041519400.pdf&filedisplay=%E7%8E%8B%E8%88%B9%E5%86%8D%E7%8F%BE%E2%80%94%E8%87%BA%E7%81%A3%E5%82%B3%E7%B5%B1%E7%A6%8F%E8%88%B9%E5%BC%8F%E9%80%A0%E8%88%B9%E5%9C%96%E8%AD%9C_compressed.pdf&flag=doc"
+          ],
+          "note": "本殿五府版本：范府千歲；不是所有王爺共同生日"
+        }
+      ]
+    },
+    "sources": [
+      "https://www.nkstemple.org.tw/worship1a.html",
+      "https://www.nkstemple.org.tw/monument3a.html",
+      "https://tcmb.culture.tw/zh-tw/detail?id=105000041838&indexCode=MOCCOLLECTIONS",
+      "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=113",
+      "https://www.oac.gov.tw/filedownload?file=imagelist%2F202512041519400.pdf&filedisplay=%E7%8E%8B%E8%88%B9%E5%86%8D%E7%8F%BE%E2%80%94%E8%87%BA%E7%81%A3%E5%82%B3%E7%B5%B1%E7%A6%8F%E8%88%B9%E5%BC%8F%E9%80%A0%E8%88%B9%E5%9C%96%E8%AD%9C_compressed.pdf&flag=doc"
+    ],
+    "notes": "各姓王爺的集合分類，不宣稱全數主祀五府千歲。本殿採李、池、吳、朱、范五府版本；聖誕只屬這個版本，通稱的王爺沒有共同生日。王船是部分王爺信仰的儀式器物，不宣稱每殿都有。"
+  },
+  {
+    "id": "mazu",
+    "name": "媽祖",
+    "aliases": [
+      "天上聖母",
+      "天后"
+    ],
+    "domain": [
+      "出入平安",
+      "航行平安",
+      "家人平安"
+    ],
+    "tagline": "慈厚莊重的媽祖端坐殿中，兩旁護衛陪你安放心願",
+    "plaque": "與天同功",
+    "hall_features": [
+      "后冠垂飾襯托莊重面容",
+      "端坐的媽祖像",
+      "千里眼與順風耳分立兩側"
+    ],
+    "customs": [
+      "信眾習慣在農曆三月二十三日祝壽"
+    ],
+    "birthday_lunar": {
+      "status": "所查來源採此日",
+      "dates": [
+        {
+          "month": 3,
+          "day": 23,
+          "tradition": "龍山寺、湖內皇天宮",
+          "sources": [
+            "https://lungshan.org.tw/tw/02_3_birthday.php",
+            "https://htgong.org.tw/?act=menuinfo&cmd=list&ml_id=20230912003"
+          ],
+          "note": "聖誕；不是各地遶境的固定日期"
+        }
+      ]
+    },
+    "sources": [
+      "https://www.lungshan.org.tw/Tour_Guide/search",
+      "https://lungshan.org.tw/tw/02_3_birthday.php",
+      "https://htgong.org.tw/?act=menuinfo&cmd=list&ml_id=20230912003",
+      "https://www.th.gov.tw/Epaper_Content/237/8184/"
+    ],
+    "notes": "九月初九為部分廟宇所列成道或飛昇紀念，與聖誕分開。此處記錄信仰稱呼與祈求事項，不把神蹟當作實證。"
+  },
+  {
+    "id": "guanyin",
+    "name": "觀世音菩薩",
+    "aliases": [
+      "觀音菩薩",
+      "觀音佛祖",
+      "觀音媽"
+    ],
+    "domain": [
+      "平安",
+      "家庭和合",
+      "心境安定"
+    ],
+    "tagline": "慈悲垂目的菩薩靜坐蓮臺，清雅殿堂讓心慢慢安定",
+    "plaque": "慈航普渡",
+    "hall_features": [
+      "白衣觀音坐於蓮臺",
+      "淨瓶與楊柳的柔和輪廓",
+      "善財童子與龍女陪侍"
+    ],
+    "customs": [
+      "信眾習慣以鮮花素果禮敬",
+      "二月十九祝壽；六月十九、九月十九另為成道與出家紀念"
+    ],
+    "birthday_lunar": {
+      "status": "所查來源採此日",
+      "dates": [
+        {
+          "month": 2,
+          "day": 19,
+          "tradition": "龍山寺、行天宮",
+          "sources": [
+            "https://lungshan.org.tw/tw/02_3_birthday.php",
+            "https://www.ht.org.tw/religion72.htm"
+          ],
+          "note": "聖誕；六月十九成道、九月十九出家，不混列為生日"
+        }
+      ]
+    },
+    "sources": [
+      "https://lungshan.org.tw/tw/02_1_1_gods.php",
+      "https://www.lungshan.org.tw/lungshan/eBooks/067.pdf",
+      "https://lungshan.org.tw/tw/02_3_birthday.php",
+      "https://www.ht.org.tw/religion72.htm",
+      "https://collections.culture.tw/nmh_collectionsweb/Collection?GID=MQM6MBMLMA",
+      "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2017.001.1482"
+    ],
+    "notes": "六月十九成道、九月十九出家紀念不可當作另外兩個出生日期。佛教菩薩也廣見於台灣民間信仰。"
+  },
+  {
+    "id": "xuantian",
+    "name": "玄天上帝",
+    "aliases": [
+      "上帝公",
+      "帝爺公",
+      "真武大帝",
+      "北極玄天上帝"
+    ],
+    "domain": [
+      "平安",
+      "消災解厄"
+    ],
+    "tagline": "披髮赤足的帝爺持劍端坐，龜蛇相伴的殿堂沉穩威嚴",
+    "plaque": "威靈赫奕",
+    "hall_features": [
+      "披髮赤足的武神造型",
+      "手持七星劍與手訣",
+      "腳邊同時有龜與蛇"
+    ],
+    "customs": [
+      "信眾習慣農曆三月初三祝壽"
+    ],
+    "birthday_lunar": {
+      "status": "所查來源採此日",
+      "dates": [
+        {
+          "month": 3,
+          "day": 3,
+          "tradition": "受天宮等台灣常見例",
+          "sources": [
+            "https://taiwangods.moi.gov.tw/html/landscape/1_0011.aspx?i=53",
+            "https://www.ht.org.tw/religion72.htm"
+          ],
+          "note": "採聖誕；九月初九另有飛昇紀念，不混列"
+        }
+      ]
+    },
+    "sources": [
+      "https://www.nantou.gov.tw/big5/news_print.php?cid=252&dptid=376480000&id=148302",
+      "https://www.yhs.org.tw/belief/index/48",
+      "https://taiwangods.moi.gov.tw/html/landscape/1_0011.aspx?i=53",
+      "https://www.ht.org.tw/religion72.htm",
+      "https://www.th.gov.tw/Epaper_Content/238/8066/",
+      "https://dict.th.gov.tw/detailPage.aspx?ID=1188",
+      "https://collections.nmth.gov.tw/CollectionContent.aspx?RNO=2003.008.0040&a=132"
+    ],
+    "notes": "大帝、二帝、三帝等分尊及地方祭期有差異；九月初九之說有歷史文獻脈絡。"
+  },
+  {
+    "id": "guansheng",
+    "name": "關聖帝君",
+    "aliases": [
+      "關公",
+      "關帝爺",
+      "武聖",
+      "恩主公",
+      "文衡聖帝"
+    ],
+    "domain": [
+      "事業順遂",
+      "經商平安",
+      "學業精進"
+    ],
+    "tagline": "重義守信的帝君紅面長髯，端正殿堂自有沉穩氣度",
+    "plaque": "萬世人極",
+    "hall_features": [
+      "紅面與修長黑鬚",
+      "關平與周倉陪侍",
+      "周倉身旁的青龍偃月刀"
+    ],
+    "customs": [
+      "信眾習慣在農曆六月二十四日祝壽"
+    ],
+    "birthday_lunar": {
+      "status": "所查來源採此日",
+      "dates": [
+        {
+          "month": 6,
+          "day": 24,
+          "tradition": "龍山寺、行天宮",
+          "sources": [
+            "https://lungshan.org.tw/tw/02_3_birthday.php",
+            "https://www.ht.org.tw/religion72.htm"
+          ],
+          "note": "採常見聖誕；正月十三飛昇紀念不混列"
+        }
+      ]
+    },
+    "sources": [
+      "https://lungshan.org.tw/tw/02_2_15_gods.php",
+      "https://www.ht.org.tw/religion299.htm",
+      "https://lungshan.org.tw/tw/02_3_birthday.php",
+      "https://www.ht.org.tw/religion72.htm",
+      "https://tcmb.culture.tw/zh-tw/detail?id=17120012905&indexCode=MOCCOLLECTIONS",
+      "https://collections.culture.tw/Object?RNO=MTEyMDExMDEwMDM%3D&SYSUID=17"
+    ],
+    "notes": "正月十三為飛昇紀念。行天宮另有關恩主為玄靈玉皇上帝的宗派尊號，本草稿不將關聖帝君與通稱天公合併。"
+  },
+  {
+    "id": "nezha",
+    "name": "中壇元帥",
+    "aliases": [
+      "太子爺",
+      "三太子",
+      "哪吒太子",
+      "哪吒"
+    ],
+    "domain": [
+      "平安",
+      "消災解厄"
+    ],
+    "tagline": "英氣活潑的太子踏著風火輪，明亮殿堂充滿向前力量",
+    "plaque": "威靈顯赫",
+    "hall_features": [
+      "孩童臉與甲冑",
+      "乾坤圈、火尖槍與混天綾",
+      "腳下風火輪",
+      "殿旁的五營令旗"
+    ],
+    "customs": [
+      "信眾習慣農曆九月初九祝壽"
+    ],
+    "birthday_lunar": {
+      "status": "所查來源採此日",
+      "dates": [
+        {
+          "month": 9,
+          "day": 9,
+          "tradition": "行天宮、湖內皇天宮",
+          "sources": [
+            "https://www.ht.org.tw/religion72.htm",
+            "https://htgong.org.tw/?act=menuinfo&cmd=list&ml_id=20230912003"
+          ],
+          "note": "聖誕"
+        }
+      ]
+    },
+    "sources": [
+      "https://www.tiangong-temple.org.tw/tw/about/gods",
+      "https://www.wufugong.org.tw/about.php",
+      "https://www.ht.org.tw/religion72.htm",
+      "https://htgong.org.tw/?act=menuinfo&cmd=list&ml_id=20230912003",
+      "https://dict.th.gov.tw/detailPage.aspx?Ca=281&ID=1195",
+      "https://families.lym.gov.tw/export/sites/ilmuseums/files/calendar/202210-10.pdf"
+    ],
+    "notes": "此項指哪吒三太子；金吒、木吒不併入。"
+  },
+  {
+    "id": "baosheng",
+    "name": "保生大帝",
+    "aliases": [
+      "大道公",
+      "吳真人"
+    ],
+    "domain": [
+      "健康平安",
+      "家人安康"
+    ],
+    "tagline": "端肅仁厚的大道公抱袖而坐，黑虎守著安靜的殿堂",
+    "plaque": "保愛黎民",
+    "hall_features": [
+      "冠帽與通袖端坐的主像",
+      "神桌下的黑虎將軍",
+      "殿旁保留藥籤文化的籤櫃"
+    ],
+    "customs": [
+      "信眾習慣農曆三月十五祝壽",
+      "傳統有藥籤文化，本產品僅呈現空白器物"
+    ],
+    "birthday_lunar": {
+      "status": "所查來源採此日",
+      "dates": [
+        {
+          "month": 3,
+          "day": 15,
+          "tradition": "行天宮、湖內皇天宮",
+          "sources": [
+            "https://www.ht.org.tw/religion72.htm",
+            "https://htgong.org.tw/?act=menuinfo&cmd=list&ml_id=20230912003"
+          ],
+          "note": "聖誕"
+        }
+      ]
+    },
+    "sources": [
+      "https://tmach-culture.tainan.gov.tw/templemuseums/warehouse/8EC9E599-2B95-486E-AFB5-1C0F7ECD5E3F/F_1673232559989e.pdf",
+      "https://www.ht.org.tw/religion72.htm",
+      "https://htgong.org.tw/?act=menuinfo&cmd=list&ml_id=20230912003",
+      "https://www.mwr.org.tw/2022guardian/xmdoc/cont?sid=0M109624751631230866&xsmsid=0M109420121220989289",
+      "https://cushow.org.tw/?act=menuinfo&cmd=detail&mi_id=20240202004&ml_id=20240202004"
+    ],
+    "notes": "此項指吳真人；勿與孫思邈或其他醫神混併。健康是祈願分類。"
+  },
+  {
+    "id": "wangmu",
+    "name": "瑤池金母",
+    "aliases": [
+      "王母娘娘",
+      "西王母",
+      "金母娘娘",
+      "母娘"
+    ],
+    "domain": [
+      "平安",
+      "家人安康"
+    ],
+    "tagline": "慈和莊重的母娘手捧蟠桃，金色殿堂洋溢安穩暖意",
+    "plaque": "母儀天下",
+    "hall_features": [
+      "金色冠帽與法袍",
+      "微笑的女神面容",
+      "手中蟠桃形成鮮明記號"
+    ],
+    "customs": [
+      "信眾習慣七月十八日祝壽"
+    ],
+    "birthday_lunar": {
+      "status": "所查來源採此日",
+      "dates": [
+        {
+          "month": 7,
+          "day": 18,
+          "tradition": "行天宮、赤崁天公廟",
+          "sources": [
+            "https://www.ht.org.tw/religion72.htm",
+            "https://www.tiangong-temple.org.tw/tw/about/gods"
+          ],
+          "note": "聖誕"
+        }
+      ]
+    },
+    "sources": [
+      "https://www.guimashan.org.tw/Deity/deity-02",
+      "https://www.mjcsg.org.tw/?act=supplies&key=shengdanzhushou",
+      "https://www.ht.org.tw/religion72.htm",
+      "https://www.tiangong-temple.org.tw/tw/about/gods",
+      "https://collections.culture.tw/Object?RNO=MjAwN0wwMTAwNjQ%3D&SYSUID=105"
+    ],
+    "notes": "蟠桃會、瑤池大會日期不可不經核實便列成另一個聖誕；本項不把宗教譜系敘事當作歷史親屬紀錄。"
+  },
+  {
+    "id": "sanshan",
+    "name": "三山國王",
+    "aliases": [
+      "三山國王公",
+      "三山王"
+    ],
+    "domain": [
+      "地方平安",
+      "家宅平安"
+    ],
+    "tagline": "三位國王並肩守望鄉里，整齊殿堂承載安居的心願",
+    "plaque": "威震閩粵",
+    "hall_features": [
+      "三尊國王並坐同龕",
+      "三位國王分別是白面、紅面、黑面",
+      "官帽與長袍形成成組輪廓"
+    ],
+    "customs": [
+      "信眾習慣祝壽、祈求地方平安"
+    ],
+    "birthday_lunar": {
+      "status": "多尊合祀，各有聖誕",
+      "dates": [
+        {
+          "month": 2,
+          "day": 25,
+          "tradition": "台灣常見合祀例",
+          "sources": [
+            "https://www.shande.org.tw/?act=menuinfo&cmd=detail&mi_id=20230113024&ml_id=20230112006",
+            "https://www.hakkatv.org.tw/news-detail/1624270967397976"
+          ],
+          "note": "大王聖誕；部分傳統合祝三王"
+        },
+        {
+          "month": 6,
+          "day": 25,
+          "tradition": "",
+          "sources": [
+            "https://www.hakka-portal.ntpc.gov.tw/article/%E4%B8%89%E5%B1%B1%E5%9C%8B%E7%8E%8B211053062037557608",
+            "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.016.0359.0003",
+            "https://www.ca.ntpc.gov.tw/new/home.jsp?act=43c8cd4505626cc5&dserno=368eeec25e347156c3053985fa5f626e0119335b5ed1c0497f7f1504d4382b5e2872b273cca26fa8&id=9ef7bf5b9218e318"
+          ],
+          "note": "二王聖誕，採資料來源所列"
+        },
+        {
+          "month": 9,
+          "day": 25,
+          "tradition": "新莊廣福宮獨山國王聖誕",
+          "sources": [
+            "https://www.hakkaradio.org.tw/news/view/categoryId/1/id/12855"
+          ],
+          "note": "三王聖誕，採資料來源所列"
+        }
+      ]
+    },
+    "sources": [
+      "https://www.shande.org.tw/?act=menuinfo&cmd=detail&mi_id=20230113024&ml_id=20230112006",
+      "https://www.hakkatv.org.tw/news-detail/1624270967397976",
+      "https://www.hakkaradio.org.tw/news/view/categoryId/1/id/12855",
+      "https://www.hakka-portal.ntpc.gov.tw/article/%E4%B8%89%E5%B1%B1%E5%9C%8B%E7%8E%8B211053062037557608",
+      "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.016.0359.0003",
+      "https://www.ca.ntpc.gov.tw/new/home.jsp?act=43c8cd4505626cc5&dserno=368eeec25e347156c3053985fa5f626e0119335b5ed1c0497f7f1504d4382b5e2872b273cca26fa8&id=9ef7bf5b9218e318"
+    ],
+    "notes": "這是巾山、明山、獨山三位國王的合稱，不是一尊；為符合常用搜尋名稱而保留群體入口。獨山國王的日期不能套到其餘二王。"
+  },
+  {
+    "id": "shennong",
+    "name": "神農大帝",
+    "aliases": [
+      "五穀王",
+      "五穀先帝",
+      "五穀仙帝",
+      "炎帝"
+    ],
+    "domain": [
+      "農作豐收",
+      "健康平安"
+    ],
+    "tagline": "質樸的神農披葉捧著稻穗，殿堂流露敬惜土地的心意",
+    "plaque": "物阜年豐",
+    "hall_features": [
+      "袒胸披葉與赤足造型",
+      "頭上小角有別於官帽",
+      "手持成熟稻穗"
+    ],
+    "customs": [
+      "信眾習慣為農作收成與平安祈願",
+      "部分奉祀傳統祭拜不使用牛肉"
+    ],
+    "birthday_lunar": {
+      "status": "所查來源採此日",
+      "dates": [
+        {
+          "month": 4,
+          "day": 26,
+          "tradition": "行天宮、湖內皇天宮",
+          "sources": [
+            "https://www.ht.org.tw/religion72.htm",
+            "https://htgong.org.tw/?act=menuinfo&cmd=list&ml_id=20230912003"
+          ],
+          "note": "聖誕"
+        }
+      ]
+    },
+    "sources": [
+      "https://www.haotian.org.tw/?act=menuinfo&ml_id=20260812001",
+      "https://www.ht.org.tw/religion72.htm",
+      "https://htgong.org.tw/?act=menuinfo&cmd=list&ml_id=20230912003",
+      "https://www.east.taichung.gov.tw/833385/833395/833400/1860315/",
+      "https://www.longcheng.org.tw/?act=menuinfo&cmd=detail&mi_id=20221124026&ml_id=20221121009"
+    ],
+    "notes": "祭典活動日與神誕可能不同；本次日期依兩廟聖誕表，未宣稱是全台唯一日期。"
+  },
+  {
+    "id": "qingshui",
+    "name": "清水祖師",
+    "aliases": [
+      "祖師公",
+      "烏面祖師",
+      "落鼻祖師",
+      "清水真人"
+    ],
+    "domain": [
+      "平安",
+      "消災解厄"
+    ],
+    "tagline": "沉靜黑面的祖師端坐殿內，樸厚氣息陪人安定步伐",
+    "plaque": "佛化蓬萊",
+    "hall_features": [
+      "黑面僧相",
+      "佛冠與僧衣的造型",
+      "端坐的祖師主像"
+    ],
+    "customs": [
+      "信眾習慣正月初六祝壽",
+      "部分地方另有五月迎祖師祭典，與生日不同"
+    ],
+    "birthday_lunar": {
+      "status": "所查來源採此日",
+      "dates": [
+        {
+          "month": 1,
+          "day": 6,
+          "tradition": "萬興宮、汐止忠順廟",
+          "sources": [
+            "https://wxg.org.tw/ching-shui-info.php?ids=shimizu1",
+            "https://zhongshun.org.tw/?act=menuinfo&cmd=detail&mi_id=20220711016&ml_id=20220708008"
+          ],
+          "note": "聖誕；五月初六等地方祭典不混列"
+        }
+      ]
+    },
+    "sources": [
+      "https://www.haotian.org.tw/?act=menuinfo&ml_id=20260812001",
+      "https://www.gogo.org.tw/gods31.html",
+      "https://wxg.org.tw/ching-shui-info.php?ids=shimizu1",
+      "https://zhongshun.org.tw/?act=menuinfo&cmd=detail&mi_id=20220711016&ml_id=20220708008",
+      "https://www.th.gov.tw/Epaper_Content/237/8631/",
+      "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=174",
+      "https://www.tamsui.ntpc.gov.tw/uploaddowndoc?file=govdata%2F202406261340010.pdf&filedisplay=%28113%E5%B9%B46%E6%9C%88%29%E6%B7%A1%E6%B0%B4%E5%8D%80%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1%28%E8%B3%87%E6%96%99%E6%9C%9F%E9%96%93%EF%BC%9A112%E5%B9%B4%29.pdf&flag=doc"
+    ],
+    "notes": "出生年在所查廟方資料有1037、1044等說法，故不列出生西元年；本次所查農曆月日一致。祖師公屬泛稱，別名搜尋須避免與其他祖師混淆。"
+  },
+  {
+    "id": "yuhuang",
+    "name": "玉皇大帝",
+    "aliases": [
+      "天公",
+      "玉皇上帝",
+      "金闕玉皇上帝"
+    ],
+    "domain": [
+      "平安",
+      "祈福"
+    ],
+    "tagline": "莊嚴無像的天公神位居中，開闊殿堂留下敬天心意",
+    "plaque": "神恩浩蕩",
+    "hall_features": [
+      "中央以神位象徵天公",
+      "神位前設敬天香爐",
+      "較高供桌安排清茶素果"
+    ],
+    "customs": [
+      "信眾習慣正月初九拜天公"
+    ],
+    "birthday_lunar": {
+      "status": "所查來源採此日",
+      "dates": [
+        {
+          "month": 1,
+          "day": 9,
+          "tradition": "行天宮、赤崁天公廟",
+          "sources": [
+            "https://www.ht.org.tw/religion72.htm",
+            "https://www.tiangong-temple.org.tw/tw/about/gods"
+          ],
+          "note": "天公生"
+        }
+      ]
+    },
+    "sources": [
+      "https://www.tiangong-temple.org.tw/tw/about/gods",
+      "https://www.mjcsg.org.tw/?act=supplies&key=shengdanzhushou",
+      "https://www.ht.org.tw/religion72.htm",
+      "https://tian.org.tw/?act=menuinfo&cmd=detail&mi_id=20221201001&ml_id=20221201001",
+      "https://www.th.gov.tw/Epaper_Content/237/8330/"
+    ],
+    "notes": "六月初六天貺日、依干支推算的天赦日不屬本欄聖誕日期。 顯示名稱改用「玉皇大帝」，玉皇上帝同樣通行，列為別名。"
+  },
+  {
+    "id": "jigong",
+    "name": "濟公禪師",
+    "aliases": [
+      "濟公",
+      "濟公活佛",
+      "濟顛和尚",
+      "道濟"
+    ],
+    "domain": [
+      "平安",
+      "消災解厄"
+    ],
+    "tagline": "灑脫親切的禪師輕握蒲扇，樸實殿堂容得下心中煩惱",
+    "plaque": "神恩浩蕩",
+    "hall_features": [
+      "破僧帽與樸素僧衣",
+      "手持扇子與佛珠",
+      "自在盤腿的坐姿"
+    ],
+    "customs": [
+      "信眾習慣農曆二月初二祝壽；不把酒肉傳說當作必備供品"
+    ],
+    "birthday_lunar": {
+      "status": "所查來源採此日",
+      "dates": [
+        {
+          "month": 2,
+          "day": 2,
+          "tradition": "行天宮、旗山玉皇宮",
+          "sources": [
+            "https://www.ht.org.tw/religion72.htm",
+            "https://kishangod.org.tw/?act=menuinfo&ml_id=20240510009"
+          ],
+          "note": "採已查得祝壽傳統，並非全台唯一日期"
+        }
+      ]
+    },
+    "sources": [
+      "https://5yuangod.org.tw/%E9%81%93%E5%A0%B4%E4%BE%9B%E5%A5%89%E7%A5%9E%E5%B0%8A/",
+      "https://shwm.org.tw/?act=menuinfo&ml_id=20250627021",
+      "https://www.ht.org.tw/religion72.htm",
+      "https://kishangod.org.tw/?act=menuinfo&ml_id=20240510009",
+      "https://collections.culture.tw/Object?RNO=MTk5NDAwMTA2NjQ%3D&SYSUID=107"
+    ],
+    "notes": "本次只採有來源的祭日及民間稱呼；神異事蹟、出生西元年未列為已證史實。平安為濟世信仰的概括分類。 顯示名稱改用「濟公禪師」，濟公活佛同樣通行，列為別名。"
+  },
+  {
+    "id": "guangze",
+    "name": "廣澤尊王",
+    "aliases": [
+      "郭聖王",
+      "郭聖公",
+      "翹腳王",
+      "聖王公",
+      "保安廣澤尊王",
+      "保安尊王"
+    ],
+    "domain": [
+      "家宅平安",
+      "消災解厄"
+    ],
+    "tagline": "少年聖王翹腳安坐殿中，親切英氣伴著家宅平安心願",
+    "plaque": "威武神烈",
+    "hall_features": [
+      "青年面容的主像",
+      "右腳盤起、左腳垂下",
+      "三山帽與窄袖袍服"
+    ],
+    "customs": [
+      "信眾習慣二月二十二日祝壽；八月另有成道或地方例祭"
+    ],
+    "birthday_lunar": {
+      "status": "所查來源採此日",
+      "dates": [
+        {
+          "month": 2,
+          "day": 22,
+          "tradition": "",
+          "sources": [
+            "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2017.001.1077",
+            "https://jialiguangze.com/",
+            "https://www.xsd-temple.com.tw/introduction_gods-01.php?no=2"
+          ],
+          "note": "採聖誕；八月二十二日不直接當作第二個生日"
+        }
+      ]
+    },
+    "sources": [
+      "https://www.kh-hsingan.org.tw/events/xingan-guangze-birthday-2026",
+      "https://www.sanching.org.tw/jdc81",
+      "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2017.001.1077",
+      "https://jialiguangze.com/",
+      "https://www.xsd-temple.com.tw/introduction_gods-01.php?no=2"
+    ],
+    "notes": "本次核實八月廿二傳統；不以某年度提前拜壽的國曆日期反推出另一個神誕。尚未完成全台各分靈廟的生誕／得道日對照。"
+  },
+  {
+    "id": "sanguan",
+    "name": "三官大帝",
+    "aliases": [
+      "三界公",
+      "三元大帝",
+      "三元三品三官大帝"
+    ],
+    "domain": [
+      "祈福",
+      "反省改過",
+      "消災解厄"
+    ],
+    "tagline": "三位帝君持笏同坐殿中，井然氣度陪人祈福也省思",
+    "plaque": "帝心簡在",
+    "hall_features": [
+      "天官、地官、水官三尊同龕",
+      "長鬚冕冠與雙手持笏",
+      "供桌前的三界公爐"
+    ],
+    "customs": [
+      "信眾習慣於上元、中元、下元三節禮敬"
+    ],
+    "birthday_lunar": {
+      "status": "多尊合祀，各有聖誕",
+      "dates": [
+        {
+          "month": 1,
+          "day": 15,
+          "tradition": "龍山寺、行天宮",
+          "sources": [
+            "https://lungshan.org.tw/tw/02_3_birthday.php",
+            "https://www.ht.org.tw/religion72.htm"
+          ],
+          "note": "上元天官聖誕"
+        },
+        {
+          "month": 7,
+          "day": 15,
+          "tradition": "龍山寺、行天宮",
+          "sources": [
+            "https://lungshan.org.tw/tw/02_3_birthday.php",
+            "https://www.ht.org.tw/religion72.htm"
+          ],
+          "note": "中元地官聖誕"
+        },
+        {
+          "month": 10,
+          "day": 15,
+          "tradition": "龍山寺、行天宮",
+          "sources": [
+            "https://lungshan.org.tw/tw/02_3_birthday.php",
+            "https://www.ht.org.tw/religion72.htm"
+          ],
+          "note": "下元水官聖誕"
+        }
+      ]
+    },
+    "sources": [
+      "https://www.tiangong-temple.org.tw/tw/about/gods",
+      "https://lungshan.org.tw/tw/02_2_16_gods.php",
+      "https://lungshan.org.tw/tw/02_3_birthday.php",
+      "https://www.ht.org.tw/religion72.htm",
+      "https://collections.culture.tw/th_collectionsweb/collection.aspx?GID=MNMAMSMHMD",
+      "https://collections.culture.tw/Object?RNO=MDc1Njk%3D&SYSUID=14"
+    ],
+    "notes": "天官、地官、水官三尊的合稱，三尊同龕、同等重要（原名單的天官、地官、水官三筆併入此筆）。公開排行榜另有天官大帝、下元水官大帝的獨立主祀，合併是名單與構圖選擇，不是否認獨立信仰。三個日期分屬三尊，不是同一尊的多種說法。"
+  },
+  {
+    "id": "kaitai",
+    "name": "開台聖王",
+    "aliases": [
+      "鄭成功",
+      "開臺聖王",
+      "國姓爺",
+      "延平郡王"
+    ],
+    "domain": [
+      "地方平安",
+      "家宅平安"
+    ],
+    "tagline": "堅毅無鬚的國姓爺微傾而坐，端正殿堂留著歷史厚度",
+    "plaque": "護國庇民",
+    "hall_features": [
+      "長方無鬚的面容與大耳",
+      "紅綠配色的文武袍",
+      "一手按膝、一手扶玉帶",
+      "身體微微前傾的坐姿"
+    ],
+    "customs": [
+      "信眾習慣農曆七月十四日祝壽；紀念祭典日期另有不同"
+    ],
+    "birthday_lunar": {
+      "status": "所查來源採此日",
+      "dates": [
+        {
+          "month": 7,
+          "day": 14,
+          "tradition": "",
+          "sources": [
+            "https://www.twtainan.net/zh-tw/attractions/detail/711/",
+            "https://anping-matsu.org.tw/114-09-05-%E8%BE%B2%E6%9B%86%E4%B8%83%E6%9C%88%E5%8D%81%E5%9B%9B-%E6%81%AD%E7%A5%9D%E5%BB%B6%E5%B9%B3%E9%83%A1%E7%8E%8B%E8%81%96%E8%AA%95%E5%8D%83%E7%A7%8B/3/"
+          ],
+          "note": "採延平郡王祝壽傳統；正月十六祭典及國曆紀念日不混列"
+        }
+      ]
+    },
+    "sources": [
+      "https://www.twtainan.net/zh-tw/attractions/detail/711/",
+      "https://anping-matsu.org.tw/114-09-05-%E8%BE%B2%E6%9B%86%E4%B8%83%E6%9C%88%E5%8D%81%E5%9B%9B-%E6%81%AD%E7%A5%9D%E5%BB%B6%E5%B9%B3%E9%83%A1%E7%8E%8B%E8%81%96%E8%AA%95%E5%8D%83%E7%A7%8B/3/"
+    ],
+    "notes": "指鄭成功（延平郡王），與開漳聖王陳元光不同。文案限地方守護與歷史記憶，不把歷史上的戰爭或族群衝突包裝成神蹟。正月十六祭典與國曆紀念日不混列為聖誕。"
+  },
+  {
+    "id": "chenghuang",
+    "name": "城隍爺",
+    "aliases": [
+      "城隍",
+      "城隍尊神"
+    ],
+    "domain": [
+      "地方平安",
+      "公道正義"
+    ],
+    "tagline": "公正嚴明的城隍端坐堂上，判官與算盤提醒坦然自省",
+    "plaque": "理陰贊陽",
+    "hall_features": [
+      "官服端坐的城隍主像",
+      "文武判官分列兩側",
+      "白面高身七爺與黑面八爺",
+      "高掛的善惡算盤"
+    ],
+    "customs": [
+      "信眾習慣參拜時省思言行、祈求地方平安"
+    ],
+    "birthday_lunar": {
+      "status": "所查來源採此日",
+      "dates": [
+        {
+          "month": 5,
+          "day": 13,
+          "tradition": "龍山寺、新化武廟",
+          "sources": [
+            "https://lungshan.org.tw/tw/02_3_birthday.php",
+            "https://shwm.org.tw/?act=menuinfo&ml_id=20250627021"
+          ],
+          "note": "採資料來源所列日期；城隍為地方神職，各地聖誕不同"
+        }
+      ]
+    },
+    "sources": [
+      "https://lungshan.org.tw/tw/02_2_12_gods.php",
+      "https://lungshan.org.tw/tw/02_3_birthday.php",
+      "https://shwm.org.tw/?act=menuinfo&ml_id=20250627021",
+      "https://htgong.org.tw/?act=menuinfo&cmd=list&ml_id=20230912003",
+      "https://dict.th.gov.tw/detailPage.aspx?ID=1208",
+      "https://www.tnnorth.gov.tw/News_Content.aspx?n=7911&s=78190&sms=11267",
+      "https://www.twcitygod.org.tw/?amp=&page_id=79"
+    ],
+    "notes": "城隍是各地城池的守護神職稱，不是全台同一位歷史人物；本項為類別入口，實作應加廟別，不自動把五月十三套到所有城隍廟。"
+  },
+  {
+    "id": "dizang",
+    "name": "地藏王菩薩",
+    "aliases": [
+      "地藏菩薩",
+      "大願地藏王菩薩",
+      "地藏王"
+    ],
+    "domain": [
+      "家人平安",
+      "追思先人"
+    ],
+    "tagline": "慈悲堅定的地藏手持錫杖，清淨殿堂安放心中的牽掛",
+    "plaque": "天竺尊嚴",
+    "hall_features": [
+      "比丘形象的主像",
+      "手持錫杖與明珠",
+      "閔公與道明和尚陪侍",
+      "素雅供桌與佛教法器"
+    ],
+    "customs": [
+      "信眾習慣以素供禮敬、追思先人"
+    ],
+    "birthday_lunar": {
+      "status": "多說並存，依廟別",
+      "dates": [
+        {
+          "month": 7,
+          "day": 30,
+          "tradition": "行天宮；該宮實際聯合恭祝為七月最後一日",
+          "sources": [
+            "https://www.ht.org.tw/religion72.htm"
+          ],
+          "note": "聖誕；採七月最後一日祝壽的傳統"
+        },
+        {
+          "month": 7,
+          "day": 29,
+          "tradition": "龍山寺列七月（廿九）卅日，含小月安排",
+          "sources": [
+            "https://lungshan.org.tw/tw/02_3_birthday.php"
+          ],
+          "note": "農曆七月為小月時，採月底祝壽；不是另一次生日"
+        }
+      ]
+    },
+    "sources": [
+      "https://lungshan.org.tw/tw/02_2_18_gods.php",
+      "https://www.lungshan.org.tw/lungshan/eBooks/070.pdf",
+      "https://www.ht.org.tw/religion72.htm",
+      "https://lungshan.org.tw/tw/02_3_birthday.php",
+      "https://www.goodness.org.tw/activity_a.php",
+      "https://collections.culture.tw/Object?RNO=MjAxNy4wMDEuMTMwMQ%3D%3D&SYSUID=11",
+      "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2004.028.1063.0002",
+      "https://www.lungshan.org.tw/tw/02_2_18_gods.php"
+    ],
+    "notes": "七月廿九常涉及農曆小月；另有廟方列廿八。不要只靠月日數字推斷宗派起源。"
+  },
+  {
+    "id": "kaizhang",
+    "name": "開漳聖王",
+    "aliases": [
+      "陳聖王",
+      "聖王公",
+      "陳元光"
+    ],
+    "domain": [
+      "地方平安",
+      "家宅平安"
+    ],
+    "tagline": "沉著有威的聖王與將軍相伴，殿堂有守土安民的氣度",
+    "plaque": "赫聲濯靈",
+    "hall_features": [
+      "官帽長鬚的武將坐像",
+      "金色武將衣飾",
+      "輔信與輔順將軍陪祀"
+    ],
+    "customs": [
+      "信眾習慣農曆二月十五祝壽",
+      "部分地方有字姓戲酬神傳統"
+    ],
+    "birthday_lunar": {
+      "status": "所查來源採此日",
+      "dates": [
+        {
+          "month": 2,
+          "day": 15,
+          "tradition": "",
+          "sources": [
+            "https://collections.culture.tw/Object?RNO=MTk4MDAwMTAyNDQ%3D&SYSUID=107",
+            "https://dict.th.gov.tw/detailPage.aspx?Ca=282&ID=1210",
+            "https://tyhjdt.org.tw/about02/"
+          ],
+          "note": "聖誕"
+        }
+      ]
+    },
+    "sources": [
+      "https://www.lym.gov.tw/ch/collection/epaper/epaper-detail/c614be0a-fb89-11e9-8482-2760f1289ae7/",
+      "https://www.tpg.org.tw/News?page=17",
+      "https://www.worldmazu.org.tw/annual-event.html",
+      "https://collections.culture.tw/Object?RNO=MTk4MDAwMTAyNDQ%3D&SYSUID=107",
+      "https://dict.th.gov.tw/detailPage.aspx?Ca=282&ID=1210",
+      "https://tyhjdt.org.tw/about02/"
+    ],
+    "notes": "祭典可提前暖壽；陳元光與忠順王陳邕不可混併，聖王公也是泛稱。"
+  },
+  {
+    "id": "jiutianxuannu",
+    "name": "九天玄女",
+    "aliases": [
+      "九天娘娘",
+      "九天玄女娘娘",
+      "玄女媽",
+      "九天玄姆"
+    ],
+    "domain": [
+      "平安",
+      "技藝精進"
+    ],
+    "tagline": "清朗堅定的玄女乘鳥而坐，展翼殿堂帶出從容的力量",
+    "plaque": "護國庇民",
+    "hall_features": [
+      "年輕女神與禽鳥形冠飾",
+      "窄袖衣裙與束腰",
+      "展翅玄鳥作為坐騎"
+    ],
+    "customs": [
+      "製香與土水匠師有奉為祖師的習慣",
+      "信眾習慣八月十八日祝壽"
+    ],
+    "birthday_lunar": {
+      "status": "所查來源採此日",
+      "dates": [
+        {
+          "month": 8,
+          "day": 18,
+          "tradition": "台中萬春宮",
+          "sources": [
+            "https://www.lswc.org.tw/tw/page/gods/gods_detail.asp?ID=77"
+          ],
+          "note": "採已查得祝壽傳統"
+        }
+      ]
+    },
+    "sources": [
+      "https://www.sanching.org.tw/jdc50",
+      "https://www.ld4m.org.tw/category/uncategorized/page/14/",
+      "https://kishangod.org.tw/?act=menuinfo&ml_id=20240510009",
+      "https://htgong.org.tw/?act=menuinfo&cmd=list&ml_id=20230912003",
+      "https://www.lswc.org.tw/tw/page/gods/gods_detail.asp?ID=77",
+      "https://collections.culture.tw/Object?RNO=MjAxNy4wMDEuMDAwMw%3D%3D&SYSUID=11",
+      "https://www.ld4m.org.tw/%E4%B9%9D%E5%A4%A9%E7%8E%84%E5%A5%B3%E2%9C%A8%E8%81%96%E8%AA%95%E5%8D%83%E7%A7%8B%E7%A5%9D%E5%A3%BD%E5%A4%A7%E5%85%B8-2/"
+    ],
+    "notes": "不同廟方聖誕表不一致。三清宮另明確區別女媧與九天玄女，故不將女媧列別名。平安屬祝壽祈願分類，未據神話延伸出額外職業專長。"
+  },
+  {
+    "id": "ludongbin",
+    "name": "孚佑帝君",
+    "aliases": [
+      "呂洞賓",
+      "呂仙祖",
+      "呂祖",
+      "純陽祖師",
+      "呂仙公"
+    ],
+    "domain": [
+      "平安",
+      "學業精進"
+    ],
+    "tagline": "瀟灑清朗的呂祖輕持拂塵，殿堂留著讀書修心的餘韻",
+    "plaque": "神恩浩蕩",
+    "hall_features": [
+      "道士帽與道袍",
+      "長鬚垂至胸前",
+      "手持拂塵的清逸造型"
+    ],
+    "customs": [
+      "信眾習慣四月十四日祝壽"
+    ],
+    "birthday_lunar": {
+      "status": "所查來源採此日",
+      "dates": [
+        {
+          "month": 4,
+          "day": 14,
+          "tradition": "行天宮、湖內皇天宮",
+          "sources": [
+            "https://www.ht.org.tw/religion72.htm",
+            "https://htgong.org.tw/?act=menuinfo&cmd=list&ml_id=20230912003"
+          ],
+          "note": "聖誕"
+        }
+      ]
+    },
+    "sources": [
+      "https://www.ht.org.tw/religion132.htm",
+      "https://www.ht.org.tw/religion299.htm",
+      "https://www.ht.org.tw/religion72.htm",
+      "https://htgong.org.tw/?act=menuinfo&cmd=list&ml_id=20230912003",
+      "https://collections.culture.tw/Object?RNO=MjAwNi4wMDMuMDAyNQ%3D%3D&SYSUID=11",
+      "https://lungshan.org.tw/tw/02_2_1_gods.php"
+    ],
+    "notes": "五文昌及五聖恩主之一。各廟所用呂祖籤譜不必等於本次六十甲子籤。"
+  },
+  {
+    "id": "linshui",
+    "name": "臨水夫人",
+    "aliases": [
+      "陳靖姑",
+      "順天聖母",
+      "臨水奶",
+      "夫人媽"
+    ],
+    "domain": [
+      "孕產平安",
+      "孩子平安",
+      "求子"
+    ],
+    "tagline": "持角握劍的夫人柔中帶剛，護幼殿堂透著堅定暖意",
+    "plaque": "仁慈保赤",
+    "hall_features": [
+      "龍角與寶劍兩件法器",
+      "長袍法衣與雲肩",
+      "女法師形象有別於持簿娘娘"
+    ],
+    "customs": [
+      "部分閩東傳統有請花求子的習慣",
+      "部分地區有孩子成長後酬謝的成年禮"
+    ],
+    "birthday_lunar": {
+      "status": "所查來源採此日",
+      "dates": [
+        {
+          "month": 1,
+          "day": 15,
+          "tradition": "白河臨水宮及馬祖臨水夫人信俗",
+          "sources": [
+            "https://w3fs.tainan.gov.tw/Download.ashx?icon=.pdf&n=MTQ5OTY3NDM4Ny5wZGY%3D&u=LzAwMS9VcGxvYWQvMTcxL3JlbHBpYy8wLzIwODU2LzY4MjZmMzI0LTAyYzYtNGY5My04OTQ0LWNlNjdhMGJlNGE3My5wZGY%3D"
+          ],
+          "note": "採陳靖姑聖誕；不把其他夫人生日合併"
+        }
+      ]
+    },
+    "sources": [
+      "https://www.nankan.gov.tw/chhtml/Detail/2421?mcid=32892",
+      "https://www.matsucc.gov.tw/wp-content/uploads/2023/12/04-%E9%A6%AC%E7%A5%96%E5%A5%BD%E7%A5%9E-%E8%87%A8%E6%B0%B4%E5%A4%AB%E4%BA%BA%E6%91%BA%E9%A0%81_N%E5%AD%97%E6%91%BA%E5%A4%96%E6%A1%86-1026.pdf",
+      "https://w3fs.tainan.gov.tw/Download.ashx?icon=.pdf&n=MTQ5OTY3NDM4Ny5wZGY%3D&u=LzAwMS9VcGxvYWQvMTcxL3JlbHBpYy8wLzIwODU2LzY4MjZmMzI0LTAyYzYtNGY5My04OTQ0LWNlNjdhMGJlNGE3My5wZGY%3D",
+      "https://tcmb.culture.tw/zh-tw/detail?id=296444&indexCode=Culture_Invisible",
+      "https://collections.culture.tw/Object?RNO=MjAxMC4wMDMuMDIwNw%3D%3D&SYSUID=11",
+      "https://gangtiantemple.org.tw/?act=menuinfo&cmd=detail&mi_id=20221215017&ml_id=20221212006"
+    ],
+    "notes": "此項限定陳靖姑；三奶夫人合祀、馬祖擺暝日期與單尊聖誕須分開，不將各村夜祭日期視作聖誕異說。"
+  },
+  {
+    "id": "zhaogongming",
+    "name": "財神爺",
+    "aliases": [
+      "趙公明",
+      "武財神",
+      "玄壇元帥",
+      "趙元帥",
+      "趙公元帥"
+    ],
+    "domain": [
+      "財運",
+      "生意順遂"
+    ],
+    "tagline": "威武黑面的財神持鞭坐虎，俐落殿堂寄託經營的盼望",
+    "plaque": "威靈顯赫",
+    "hall_features": [
+      "黑面虯髯的武將相",
+      "手持鐵鞭與元寶",
+      "身下的黑虎坐騎"
+    ],
+    "customs": [
+      "信眾習慣為生意與財運祈願；財神種類不只趙公明"
+    ],
+    "birthday_lunar": {
+      "status": "所查來源採此日",
+      "dates": [
+        {
+          "month": 3,
+          "day": 15,
+          "tradition": "松山奉天宮、花蓮港天宮",
+          "sources": [
+            "https://www.ftg.org.tw/autopage_detail/3/27",
+            "https://gangtiantemple.org.tw/?act=menuinfo&cmd=detail&mi_id=20221216007&ml_id=20221212006"
+          ],
+          "note": "玄壇元帥聖誕；正月初五迎財神不混列"
+        }
+      ]
+    },
+    "sources": [
+      "https://www.hkk.org.tw/?act=webpage&type=ceremony3",
+      "https://www.ftg.org.tw/autopage_detail/3/27",
+      "https://gangtiantemple.org.tw/?act=menuinfo&cmd=detail&mi_id=20221216007&ml_id=20221212006",
+      "https://collections.nmth.gov.tw/CollectionContent.aspx?RNO=2010.003.0210&a=132",
+      "https://www.mjib.gov.tw/FileUploads/eBooks/df0b8367f8014ea6883636ce9e91e428/Book_file/b216449d11f54996a19274528fec40b7.pdf",
+      "https://www.wufugong.org.tw/about.php",
+      "https://wufugong.org.tw/service.php"
+    ],
+    "notes": "武財神也可能指關公；五路財神是合稱，不當成趙公明唯一同義詞。 顯示名稱用泛稱「財神爺」，本欄指趙公明（玄壇元帥、武財神）；財神爺也可指其他文武財神，不宣稱所有財神都是趙公明。正月初五迎財神與三月十五玄壇聖誕分開。"
+  },
+  {
+    "id": "zhusheng",
+    "name": "註生娘娘",
+    "aliases": [
+      "註生媽",
+      "註胎娘娘"
+    ],
+    "domain": [
+      "求子",
+      "孕產平安",
+      "孩子平安"
+    ],
+    "tagline": "溫柔持筆的娘娘守著生育簿，柔和殿堂承接家人期盼",
+    "plaque": "神恩浩蕩",
+    "hall_features": [
+      "手持毛筆與生育簿",
+      "婦人髮髻與寬袖袍服",
+      "婆姐陪祀的護幼意象"
+    ],
+    "customs": [
+      "信眾習慣為求子或孕產平安祈願"
+    ],
+    "birthday_lunar": {
+      "status": "所查來源採此日",
+      "dates": [
+        {
+          "month": 3,
+          "day": 20,
+          "tradition": "龍山寺、湖內皇天宮",
+          "sources": [
+            "https://lungshan.org.tw/tw/02_3_birthday.php",
+            "https://htgong.org.tw/?act=menuinfo&cmd=list&ml_id=20230912003"
+          ],
+          "note": "採常見聖誕；不同地方人物神傳統不合併為同一生日"
+        }
+      ]
+    },
+    "sources": [
+      "https://www.wufugong.org.tw/about.php?class_id=2",
+      "https://lungshan.org.tw/tw/02_3_birthday.php",
+      "https://htgong.org.tw/?act=menuinfo&cmd=list&ml_id=20230912003",
+      "https://shwm.org.tw/?act=menuinfo&ml_id=20250627021",
+      "https://collections.nmth.gov.tw/CollectionContent.aspx?RNO=2017.001.0777&a=132",
+      "https://dict.th.gov.tw/detailPage.aspx?Ca=281&ID=1198"
+    ],
+    "notes": "神格認同有地方差異；新化武廟括註玉皇三公主是該廟說法，不作全台共通別名。也不直接與臨水夫人合併。"
+  },
+  {
+    "id": "wenchang",
+    "name": "文昌帝君",
+    "aliases": [
+      "梓潼帝君",
+      "文昌梓潼帝君"
+    ],
+    "domain": [
+      "考試順利",
+      "學業精進",
+      "仕途順遂"
+    ],
+    "tagline": "文雅沉著的帝君端坐案前，筆墨清香陪你專心向學",
+    "plaque": "文明氣象",
+    "hall_features": [
+      "文官冠服的端坐主像",
+      "天聾與地啞兩童子陪侍",
+      "供桌上的毛筆與文具"
+    ],
+    "customs": [
+      "信眾習慣準備蔥、芹菜與白蘿蔔",
+      "考前帶文具或准考證影本祈願"
+    ],
+    "birthday_lunar": {
+      "status": "所查來源採此日",
+      "dates": [
+        {
+          "month": 2,
+          "day": 3,
+          "tradition": "龍山寺、行天宮",
+          "sources": [
+            "https://lungshan.org.tw/tw/02_3_birthday.php",
+            "https://www.ht.org.tw/religion72.htm"
+          ],
+          "note": "聖誕"
+        }
+      ]
+    },
+    "sources": [
+      "https://www.wufugong.org.tw/about.php?class_id=2",
+      "https://www.ht.org.tw/religion299.htm",
+      "https://lungshan.org.tw/tw/02_3_birthday.php",
+      "https://www.ht.org.tw/religion72.htm",
+      "https://lungshan.org.tw/tw/02_2_1_gods.php",
+      "https://www.wcgt.org/web/pages/page.php?sid=3",
+      "https://www.jian.org.tw/god/detail/?sn=6",
+      "https://www.tao.tycg.gov.tw/News_Content.aspx?n=6277&s=648449&sms=11347"
+    ],
+    "notes": "本項為梓潼帝君，不將五文昌全部當作其別名。"
+  },
+  {
+    "id": "huye",
+    "name": "虎爺",
+    "aliases": [
+      "虎爺公",
+      "虎將軍",
+      "下壇將軍",
+      "虎爺將軍",
+      "虎爺大將軍"
+    ],
+    "domain": [
+      "孩子平安",
+      "財運"
+    ],
+    "tagline": "樸拙小虎蹲守神桌下方，低低燈火照出親近的守護感",
+    "plaque": "威靈顯赫",
+    "hall_features": [
+      "神桌下方的低龕",
+      "黃底黑斑、蹲踞仰望的小虎造型",
+      "低龕前的生雞蛋與錢水碗"
+    ],
+    "customs": [
+      "部分信眾習慣供奉生雞蛋",
+      "部分地方有錢水碗換錢的習慣；供品依傳統而異"
+    ],
+    "birthday_lunar": {
+      "status": "所查來源採此日",
+      "dates": [
+        {
+          "month": 6,
+          "day": 6,
+          "tradition": "三重義天宮、松山奉天宮",
+          "sources": [
+            "https://www.itien.org.tw/?act=menuinfo&cmd=detail&mi_id=20240304007&ml_id=20240221008",
+            "https://www.ftg.org.tw/autopage_detail/3/80"
+          ],
+          "note": "採常見虎爺聖誕；不同虎將軍傳統可異"
+        }
+      ]
+    },
+    "sources": [
+      "https://www.tiangong-temple.org.tw/tw/about/gods",
+      "https://tmach-culture.tainan.gov.tw/templemuseums/warehouse/8EC9E599-2B95-486E-AFB5-1C0F7ECD5E3F/F_1673232559989e.pdf",
+      "https://www.itien.org.tw/?act=menuinfo&cmd=detail&mi_id=20240304007&ml_id=20240221008",
+      "https://www.ftg.org.tw/autopage_detail/3/80",
+      "https://www.kwwt.org.tw/?act=menuinfo&cmd=detail&mi_id=20250630002&ml_id=20210108004",
+      "https://dict.th.gov.tw/detailPage.aspx?ID=1701",
+      "https://collections.culture.tw/Object?RNO=MjAwMy4wMDUuMDAxMQ%3D%3D&SYSUID=11"
+    ],
+    "notes": "虎爺為多廟所祀護法神獸，廟別神格與慶典日期不同；高雄文武聖殿區分六月初六暖壽與廿五壽誕。"
+  },
+  {
+    "id": "kuixing",
+    "name": "魁星",
+    "aliases": [
+      "大魁星君",
+      "魁斗星君",
+      "魁星爺",
+      "文魁夫子"
+    ],
+    "domain": [
+      "考試順利",
+      "學業精進"
+    ],
+    "tagline": "奮筆踢斗的魁星昂然獨立，文氣殿堂多了一股衝勁",
+    "plaque": "神恩浩蕩",
+    "hall_features": [
+      "鬼面造型與上舉毛筆",
+      "單腳立於鰲頭",
+      "另一腳向後高踢"
+    ],
+    "customs": [
+      "信眾習慣考前帶准考證影本祈願"
+    ],
+    "birthday_lunar": {
+      "status": "所查來源採此日",
+      "dates": [
+        {
+          "month": 7,
+          "day": 7,
+          "tradition": "龍山寺、行天宮",
+          "sources": [
+            "https://lungshan.org.tw/tw/02_3_birthday.php",
+            "https://www.ht.org.tw/religion72.htm"
+          ],
+          "note": "聖誕"
+        }
+      ]
+    },
+    "sources": [
+      "https://lungshan.org.tw/tw/02_2_2_gods.php",
+      "https://www.tiangong-temple.org.tw/tw/about/gods",
+      "https://lungshan.org.tw/tw/02_3_birthday.php",
+      "https://www.ht.org.tw/religion72.htm",
+      "https://dict.th.gov.tw/detailPage.aspx?ID=1448",
+      "https://dict.th.gov.tw/detailPage.aspx?ID=1242",
+      "https://collections.culture.tw/Object?RNO=MTk5NDAwMTA3NTY%3D&SYSUID=107"
+    ],
+    "notes": "與文昌帝君分列；不同來源以大魁星君、魁斗星君稱呼。"
+  },
+  {
+    "id": "yuelao",
+    "name": "月下老人",
+    "aliases": [
+      "月老",
+      "月老神君",
+      "月老星君",
+      "月老公"
+    ],
+    "domain": [
+      "良緣",
+      "感情和合"
+    ],
+    "tagline": "慈眉白鬚的月老牽著紅線，暖暖殿堂收放心底期盼",
+    "plaque": "神恩浩蕩",
+    "hall_features": [
+      "白鬚老人的和藹面容",
+      "手邊的姻緣簿與紅線",
+      "供桌上的紅線與喜糖"
+    ],
+    "customs": [
+      "信眾習慣祈求紅線與良緣",
+      "心願圓滿後，信眾習慣帶喜糖或喜餅回來答謝"
+    ],
+    "birthday_lunar": {
+      "status": "所查來源採此日",
+      "dates": [
+        {
+          "month": 8,
+          "day": 15,
+          "tradition": "龍山寺、新化武廟",
+          "sources": [
+            "https://lungshan.org.tw/tw/02_3_birthday.php",
+            "https://shwm.org.tw/?act=menuinfo&ml_id=20250627021"
+          ],
+          "note": "聖誕"
+        }
+      ]
+    },
+    "sources": [
+      "https://www.wufugong.org.tw/about.php?class_id=2",
+      "https://lungshan.org.tw/tw/02_3_birthday.php",
+      "https://shwm.org.tw/?act=menuinfo&ml_id=20250627021",
+      "https://lungshan.org.tw/tw/02_2_19_gods.php",
+      "https://www.lecheng.org.tw/YueLao_Worship.aspx"
+    ],
+    "notes": "為民間姻緣信仰；不加入來源未載的配對保證。"
+  },
+  {
+    "id": "huatuo",
+    "name": "華佗仙師",
+    "aliases": [
+      "華佗",
+      "華佗仙翁",
+      "華陀仙師",
+      "華佗神醫"
+    ],
+    "domain": [
+      "健康平安",
+      "家人安康"
+    ],
+    "tagline": "沉著仁厚的仙師長鬚垂胸，靜謐殿堂收放心底牽掛",
+    "plaque": "護國庇民",
+    "hall_features": [
+      "端坐長者與深色長鬚",
+      "平頂冠帽與金色寬袖袍服",
+      "手邊一把深色羽扇"
+    ],
+    "customs": [
+      "信眾習慣農曆四月十八日祝壽"
+    ],
+    "birthday_lunar": {
+      "status": "所查來源採此日",
+      "dates": [
+        {
+          "month": 4,
+          "day": 18,
+          "tradition": "龍山寺、湖內皇天宮",
+          "sources": [
+            "https://lungshan.org.tw/tw/02_3_birthday.php",
+            "https://htgong.org.tw/?act=menuinfo&cmd=list&ml_id=20230912003"
+          ],
+          "note": "採資料來源所列聖誕，不與孫思邈混同"
+        }
+      ]
+    },
+    "sources": [
+      "https://lungshan.org.tw/tw/02_2_17_gods.php",
+      "https://lungshan.org.tw/tw/02_3_birthday.php",
+      "https://htgong.org.tw/?act=menuinfo&cmd=list&ml_id=20230912003",
+      "https://lungshan.org.tw/tw/images/img02_2_17.jpg"
+    ],
+    "notes": "來源有佗／陀異體寫法；與保生大帝分列。健康是民俗祈求類別，不表示醫療效果。"
+  }
+]

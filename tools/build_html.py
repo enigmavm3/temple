@@ -1,152 +1,18 @@
-"""產生 docs/ 的 HTML、sitemap.xml（共用頁首頁尾）。
+"""產生 docs/ 的 HTML、sitemap.xml（共用頁首頁尾），以及 docs/guide/ 的搜尋頁面（見 tools/guides.py）。
 
 用法（在 repo 根目錄）：python tools/build_html.py
 條款類四頁的內文與收費頁的價目，取自產品官網的快照 tools/source/product_site/*.html（文字不改）。
 site.css、字型、圖片不由本程式產生。"""
-import json
 import re
-from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+import guides
+from site_common import (BASE, CTA_TEXT, DOCS, HONEST_FINE, LINE, OG, ROOT, crumbs, cta, faq_html, footer,  # noqa: F401
+                         head, header, ld, strip_tags, write)
+
 LIVE = ROOT / "tools" / "source" / "product_site"   # 產品官網（religion 的 FastAPI 官網）渲染結果的快照
-DOCS = ROOT / "docs"
-BASE = "https://triplehai.com/temple/"
 OLD = "https://web-production-36fe7bad.up.railway.app"
-LINE = "https://line.me/R/ti/p/%40564szswh"
-OG = BASE + "og-image.jpg"
 SITE_DATE = "2026-11-25"
-
-# 楷書：自架 Penglai Kai（全字庫正楷體的子集，OFL 1.1）。tools/subset_font.py 依頁面用字切成三份：
-# kai-hero（首屏用字，預載）、kai-home（首頁其他用字）、kai-site（分頁標題等用字），以 unicode-range 按需下載。
-def fonts(pre=""):
-    return f'<link rel="preload" href="{pre}fonts/kai-hero.woff2" as="font" type="font/woff2" crossorigin>'
-
-
-GA_ID = "G-6KMVJK1X1X"
-# line_click：點到加好友連結（line.me、lin.ee）時送出；cta_position 取最近的 data-cta，沒有就用所在區塊的 id，再沒有就是 other
-GA = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>'
-      "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());"
-      f"gtag('config','{GA_ID}');"
-      "document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*=\"line.me\"],a[href*=\"lin.ee\"]');if(!a)return;"
-      "var c=a.closest('[data-cta]'),s=a.closest('section,article,header,footer');"
-      "gtag('event','line_click',{link_url:a.href,page_path:location.pathname,cta_position:c?c.getAttribute('data-cta'):(s&&s.id)||'other'});},true);</script>")
-
-
-def ld(obj):
-    return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False, separators=(",", ":")) + "</script>"
-
-
-def crumbs(path, name):
-    return ld({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "蓬萊仙闕", "item": BASE},
-        {"@type": "ListItem", "position": 2, "name": name, "item": BASE + path}]})
-
-
-def head(*, path, title, desc, og_type="website", extra="", noindex=False, absolute=False, body_class=""):
-    url = BASE + path
-    pre = BASE if absolute else ""
-    meta = [
-        '<!doctype html>', '<html lang="zh-Hant-TW">', '<head>',
-        '<meta charset="utf-8">',
-        '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">',
-        GA,
-        f'<title>{title}</title>',
-        f'<meta name="description" content="{desc}">',
-        '<meta name="theme-color" content="#faedda">',
-    ]
-    if noindex:
-        meta.append('<meta name="robots" content="noindex">')
-    else:
-        meta += [
-            f'<link rel="canonical" href="{url}">',
-            f'<meta property="og:type" content="{og_type}">',
-            '<meta property="og:site_name" content="蓬萊仙闕">',
-            '<meta property="og:locale" content="zh_TW">',
-            f'<meta property="og:title" content="{title}">',
-            f'<meta property="og:description" content="{desc}">',
-            f'<meta property="og:url" content="{url}">',
-            f'<meta property="og:image" content="{OG}">',
-            '<meta property="og:image:width" content="1200">',
-            '<meta property="og:image:height" content="630">',
-            '<meta property="og:image:alt" content="蓬萊仙闕：宣紙上的水墨遠山與一輪淡朱色的日，寫著「心裡有事的時候，這裡有一炷香的安靜。」">',
-            '<meta name="twitter:card" content="summary_large_image">',
-            f'<meta name="twitter:title" content="{title}">',
-            f'<meta name="twitter:description" content="{desc}">',
-            f'<meta name="twitter:image" content="{OG}">',
-        ]
-    meta += [
-        f'<link rel="icon" href="{pre}favicon.svg" type="image/svg+xml">',
-        f'<link rel="icon" href="{pre}favicon-32.png" type="image/png" sizes="32x32">',
-        f'<link rel="apple-touch-icon" href="{pre}apple-touch-icon.png">',
-        fonts(pre),
-        f'<link rel="stylesheet" href="{pre}site.css">',
-    ]
-    if extra:
-        meta.append(extra)
-    meta += ['</head>', f'<body class="{body_class}">' if body_class else '<body>', '<a class="skip" href="#main">跳到主要內容</a>']
-    return "\n".join(meta)
-
-
-def header(current="", absolute=False):
-    pre = BASE if absolute else ""
-    home = BASE if absolute else "./"
-
-    def a(href, label, key):
-        cur = ' aria-current="page"' if key == current else ""
-        return f'<a href="{pre}{href}"{cur}>{label}</a>'
-
-    return f"""
-<header class="site-head">
-  <a class="brand" href="{home}" aria-label="蓬萊仙闕首頁"><span class="seal" aria-hidden="true">仙</span><span class="brand-name">蓬萊仙闕</span></a>
-  <nav class="nav" aria-label="主選單">
-    {a("features.html", "功能", "features")}
-    {a("plans.html", "收費", "plans")}
-    {a("faq.html", "常見問題", "faq")}
-    <a class="btn btn-line nav-cta" href="{LINE}" rel="noopener" data-cta="header">加 LINE 好友</a>
-  </nav>
-</header>
-"""
-
-
-CTA_TEXT = "加 LINE 好友，進廟靜一靜"
-HONEST_FINE = "線上儀式體驗，廟公由 AI 扮演。沒有實體廟宇，與任何真實宮廟或宗教團體無關。"
-
-
-def footer(absolute=False, dock=False):
-    pre = BASE if absolute else ""
-    home = BASE if absolute else "./"
-    dock_html = ""
-    if dock:
-        dock_html = f"""
-<div class="dock" aria-hidden="true"><a class="btn btn-line" href="{LINE}" rel="noopener" tabindex="-1" data-cta="dock">{CTA_TEXT}</a></div>
-<script>(function(){{var d=document.querySelector(".dock"),t=document.querySelector("[data-hero-cta]");if(!d)return;if(!t||!("IntersectionObserver" in window)){{d.classList.add("show");return}}new IntersectionObserver(function(e){{var r=e[0];d.classList.toggle("show",!r.isIntersecting&&r.boundingClientRect.top<0)}}).observe(t)}})();</script>"""
-    return f"""
-<footer class="site-foot">
-  <div class="foot-in">
-    <div class="foot-brand">
-      <a class="brand" href="{home}"><span class="seal" aria-hidden="true">仙</span><span class="brand-name">蓬萊仙闕</span></a>
-      <p class="fine">{HONEST_FINE}</p>
-    </div>
-    <nav class="foot-links" aria-label="認識蓬萊仙闕">
-      <p class="foot-h">認識蓬萊仙闕</p>
-      <a href="{pre}features.html">功能介紹</a><a href="{pre}plans.html">收費方式</a><a href="{pre}faq.html">常見問題</a>
-    </nav>
-    <nav class="foot-links" aria-label="條款與客服">
-      <p class="foot-h">條款與客服</p>
-      <a href="{pre}terms.html">服務條款</a><a href="{pre}privacy.html">隱私權政策</a><a href="{pre}refunds.html">退款辦法</a><a href="{pre}contact.html">商家與客服</a>
-    </nav>
-    <p class="foot-co">營業主體：艾鐸有限公司<br>統一編號：62222415<br>客服信箱：<a href="mailto:contact@triplehai.com">contact@triplehai.com</a></p>
-    <p class="copy">© 2026 蓬萊仙闕・艾鐸有限公司</p>
-  </div>
-</footer>{dock_html}
-</body>
-</html>
-"""
-
-
-def cta(attr="", cls="", pos=""):
-    dc = f' data-cta="{pos}"' if pos else ""
-    return f'<a class="btn btn-line{(" " + cls) if cls else ""}" href="{LINE}" rel="noopener"{attr}{dc}>{CTA_TEXT}</a>'
+# 頁首、頁尾、GA、cta、write 等共用片段在 tools/site_common.py（docs/guide/ 的搜尋頁面也用同一份）
 
 
 def img(name, alt, w, h, cls="", lazy=True, sizes=None):
@@ -159,11 +25,6 @@ def img(name, alt, w, h, cls="", lazy=True, sizes=None):
 
 def scene(name, alt, sizes):
     return img(name, alt, 560, 840, sizes=sizes)
-
-
-def write(name, html):
-    assert not re.search(r'(href|src|srcset)="/', html), name
-    (DOCS / name).write_text(html, encoding="utf-8", newline="\n")
 
 
 def closing(title_html, body="", hero_cta=True):
@@ -206,14 +67,6 @@ Q_LAMP = ("光明燈的金額為什麼可以自己填？付多一點有差嗎？
 Q_DEITY = ("可以換主神嗎？", "第一次進廟先選一位主神；之後走進哪一間廟，就向那間廟的主神請示。每一尊主神都有一間人人可拜的公廟，正殿的樣子各不相同。")
 Q_NAME = ("廟名會用到真實宮廟的名字嗎？", "廟名一律不使用真實宮廟的名稱。")
 Q_URGENT = ("遇到很急、很危險的事怎麼辦？", "本服務不提供醫療、投資、法律或其他專業意見。遇到這類問題，請找合格的專業人士；遇到危急情況，請立即撥打 110、119，或撥打 1925 安心專線。")
-
-
-def faq_html(items):
-    return "\n".join(f"    <details>\n      <summary>{q}</summary>\n      <p>{a}</p>\n    </details>" for q, a in items)
-
-
-def strip_tags(s):
-    return re.sub(r"<[^>]+>", "", s)
 
 
 # ---------------------------------------------------------------- 首頁（水墨：首屏 → 三幅掛軸 → 有些時候 → 怎麼開始 → 必要的疑問 → 結尾）
@@ -509,13 +362,16 @@ p404 = head(path="404.html", title="找不到頁面｜蓬萊仙闕", desc="這�
 """ + footer(absolute=True)
 write("404.html", p404)
 
-# ---------------------------------------------------------------- sitemap（條款頁的 lastmod 跟著頁面上的「最後更新」）
+# ---------------------------------------------------------------- 搜尋頁面（docs/guide/；內容檔在 tools/content/guide/，見 tools/guides.py）
+guide_pages = guides.build()
+
+# ---------------------------------------------------------------- sitemap（條款頁的 lastmod 跟著頁面上的「最後更新」；搜尋頁面用內容檔的 updated）
 pages = [("", SITE_DATE), ("features.html", "2026-11-28"), ("plans.html", "2026-11-26"), ("faq.html", "2026-11-28")] + \
-        [(p, doc_dates[p]) for p in ["terms.html", "privacy.html", "refunds.html", "contact.html"]]
+        [(p, doc_dates[p]) for p in ["terms.html", "privacy.html", "refunds.html", "contact.html"]] + guide_pages
 (DOCS / "sitemap.xml").write_text(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + "".join(f"  <url><loc>{BASE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in pages) + "</urlset>\n",
     encoding="utf-8", newline="\n")
 # 子路徑下的 robots.txt 不會被搜尋引擎讀取（只讀網域根目錄），不再產生；見 README「發佈」。
 (DOCS / "robots.txt").unlink(missing_ok=True)
-print("ok", doc_dates)
+print("ok", doc_dates, f"搜尋頁面 {len(guide_pages)} 個網址")
