@@ -9,7 +9,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 BASE = "https://triplehai.com/temple/"
-LINE = "https://line.me/R/ti/p/%40564szswh"
+# 加好友連結用 LINE 官方帳號後台的追蹤連結（lin.ee，可算出從官網來的好友數）；結構化資料 sameAs 用公開的帳號頁與自訂 ID 網址
+LINE = "https://lin.ee/OZEiGlGY"
+LINE_SAME_AS = ["https://page.line.me/temples", "https://line.me/R/ti/p/@temples"]
 OG = BASE + "og-image.jpg"
 
 

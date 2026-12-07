@@ -6,7 +6,7 @@ site.css、字型、圖片不由本程式產生。"""
 import re
 
 import guides
-from site_common import (BASE, CTA_TEXT, DOCS, HONEST_FINE, LINE, OG, ROOT, crumbs, cta, faq_html, footer,  # noqa: F401
+from site_common import (BASE, CTA_TEXT, DOCS, HONEST_FINE, LINE, LINE_SAME_AS, OG, ROOT, crumbs, cta, faq_html, footer,  # noqa: F401
                          head, header, ld, strip_tags, write)
 
 LIVE = ROOT / "tools" / "source" / "product_site"   # 產品官網（religion 的 FastAPI 官網）渲染結果的快照
@@ -81,7 +81,7 @@ org = {
          "brand": {"@type": "Brand", "name": "蓬萊仙闕", "logo": BASE + "logo-512.png"},
          "address": {"@type": "PostalAddress", "streetAddress": "吳興街19號", "addressLocality": "信義區",
                      "addressRegion": "台北市", "addressCountry": "TW"},
-         "sameAs": [LINE],
+         "sameAs": LINE_SAME_AS,
          "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "email": "contact@triplehai.com",
                           "availableLanguage": "zh-Hant"}},
         {"@type": "WebSite", "@id": BASE + "#site", "name": "蓬萊仙闕", "url": BASE, "inLanguage": "zh-Hant-TW",
@@ -341,8 +341,9 @@ for live_name, out, crumb in [("terms", "terms.html", "服務條款"), ("privacy
     for old, new in LINKS.items():
         article = article.replace(f'href="{old}"', f'href="{new}"')
     assert OLD not in article
-    # 內文裡的加好友連結也標上位置，line_click 才分得出來
-    article = re.sub(r'(<a href="https://line\.me/[^"]*")', lambda m: m.group(1) + f' data-cta="{out[:-5]}"', article)
+    # 快照裡的加好友連結（產品官網的 line.me 網址）一律換成本站的追蹤連結 LINE，並標上位置，line_click 才分得出來
+    article = re.sub(r'<a href="https://line\.me/R/ti/p/[^"]*"', f'<a href="{LINE}"', article)
+    article = article.replace(f'<a href="{LINE}"', f'<a href="{LINE}" data-cta="{out[:-5]}"')
     doc_dates[out] = re.search(r"最後更新：(\d{4}-\d{2}-\d{2})", article).group(1)
     page = head(path=out, title=title, desc=desc, og_type="article", extra=crumbs(out, crumb)) + header() + f'\n<main id="main">\n{article}\n</main>\n' + footer()
     write(out, page)
