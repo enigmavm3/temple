@@ -114,6 +114,20 @@ python -m unittest discover -s tools/tests -v    # 或 python -m pytest tools/te
 
 不寫入 `docs/`；需要 `lunar_python` 的日期測試在沒裝時會跳過。
 
+### 排程發佈（`tools/seo/`）
+
+雲端排程（Claude Code 排程代理，每週一、三、五）每次發 3 頁，照 `tools/seo/PLAYBOOK.md` 逐字執行；手動跑時指令裡有「補發」就完整做一批。
+
+| 檔案 | 用途 |
+|---|---|
+| `tools/seo/PLAYBOOK.md` | 每次執行的固定程序：選題、查證、寫內容檔、產生與檢查（最多修 3 輪，不過就標失敗）、檔案白名單、commit／push、週一週報、報告格式 |
+| `tools/seo/queue.json` | 題目佇列：`slug`、`type`、`title_hint`、`angle`（要回答的問題與和其他頁的分界）、`scene`、`facts`（節日／神明 id、籤號、已核對的 `dates`）、`event_date`／`not_before`／`publish_by`／`expires`、`status`（queued／published／failed／expired）、`priority`。挑選：可做的 queued 裡 `publish_by` 早的先，再看 `priority` |
+| `tools/seo/seo_queue.py` | `next`（這次做哪幾題）、`mark`（改狀態並寫 log）、`summary`（週報統計）、`verify`（id 在快照裡、日期用 `lunar_python` 核對、和內容檔一致） |
+| `tools/seo/log.jsonl` | 每頁一行：`date`、`slug`、`result`、`reason` |
+| `tools/seo/weekly/` | 週一的週報 |
+
+加題目或改順序：直接編輯 `queue.json`（日期放進 `facts.dates`，格式同內容檔的 `dates`），改完跑 `python tools/seo/seo_queue.py verify`。
+
 ### 更新快照
 
 產品端的 `data/deities.json`、`data/festivals.json`、`data/qian_60jiazi.json` 或楷書字型改版時，在本機（旁邊有 `../religion`，或設 `RELIGION_DIR`）跑 `python tools/update_sources.py`（只要其中一樣就加 `--facts` 或 `--font`），它會原樣複製到 `tools/source/facts/`、`tools/source/fonts/`；之後重跑產生器、`subset_font.py`（換了字型時）與檢查器，一起 commit。

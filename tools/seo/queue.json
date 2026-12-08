@@ -1,0 +1,2521 @@
+{
+  "_說明": "搜尋頁面的題目佇列，雲端排程照 tools/seo/PLAYBOOK.md 每次取 3 筆。挑選規則與欄位見 PLAYBOOK.md；狀態只用 queued／published／failed／expired。published 的前六筆是 2026-11-30 首批上線的頁面，標記已涵蓋，避免重複。",
+  "generated": "2026-12-08",
+  "items": [
+    {
+      "slug": "dongzhi-2026",
+      "type": "festival",
+      "title_hint": "2026 冬至拜拜：哪一天、拜什麼、怎麼拜",
+      "angle": "已上線，涵蓋：冬至日期、供品、拜法、在外地怎麼過",
+      "scene": "censer",
+      "facts": {},
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "published",
+      "priority": 0,
+      "published": "2026-11-30"
+    },
+    {
+      "slug": "zhijiao",
+      "type": "howto",
+      "title_hint": "擲筊怎麼看？聖筊、笑筊、陰筊的意思與問法",
+      "angle": "已上線，涵蓋：筊杯、三種筊象、稟告、問法、幾個聖筊算數",
+      "scene": "main_hall",
+      "facts": {},
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "published",
+      "priority": 0,
+      "published": "2026-11-30"
+    },
+    {
+      "slug": "qiuqian",
+      "type": "howto",
+      "title_hint": "求籤怎麼求？從稟告、抽籤、擲筊確認到看籤詩",
+      "angle": "已上線，涵蓋：求籤步驟、六十甲子籤簡介、籤詩怎麼讀、下下籤 FAQ",
+      "scene": "qian",
+      "facts": {},
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "published",
+      "priority": 0,
+      "published": "2026-11-30"
+    },
+    {
+      "slug": "an-taisui-2027",
+      "type": "festival",
+      "title_hint": "2027 丁未年安太歲：哪些生肖、什麼時候安、怎麼安",
+      "angle": "已上線，涵蓋：2027 犯太歲生肖、安太歲與謝太歲時間、到廟登記或在家安奉（含春節、天公生、元宵、立春日期）",
+      "scene": "censer",
+      "facts": {},
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "published",
+      "priority": 0,
+      "published": "2026-11-30"
+    },
+    {
+      "slug": "guangmingdeng",
+      "type": "howto",
+      "title_hint": "點光明燈是什麼？意義、什麼時候點、線上點燈怎麼算",
+      "angle": "已上線，涵蓋：光明燈意義、與太歲燈文昌燈差異、登記時間、線上燈牆",
+      "scene": "lamp",
+      "facts": {},
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "published",
+      "priority": 0,
+      "published": "2026-11-30"
+    },
+    {
+      "slug": "songshen-2027",
+      "type": "festival",
+      "title_hint": "2027 送神與接神：日期、時間習俗與供品",
+      "angle": "已上線，涵蓋：送神（十二月廿四）與接神（正月初四）的日期、由來、供品金紙、甲馬、迎財神與接神差異",
+      "scene": "calendar",
+      "facts": {},
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "published",
+      "priority": 0,
+      "published": "2026-11-30"
+    },
+    {
+      "slug": "weiya-2027",
+      "type": "festival",
+      "title_hint": "2027 尾牙拜拜：哪一天、拜土地公準備什麼",
+      "angle": "搜尋「尾牙拜拜」「尾牙拜什麼」的人要知道今年尾牙是哪一天、商家與家裡怎麼拜土地公、供品與金紙。和送神頁不同：主角是土地公與「做牙」的收尾（頭牙到尾牙），不是送神。",
+      "scene": "censer",
+      "facts": {
+        "festivals": [
+          "last_tooth",
+          "first_tooth",
+          "monthly_second_tooth",
+          "monthly_sixteenth_tooth"
+        ],
+        "deities": [
+          "tudigong"
+        ],
+        "dates": {
+          "weiya": {
+            "date": "2027-01-23",
+            "festival": "last_tooth"
+          }
+        }
+      },
+      "event_date": "2027-01-23",
+      "not_before": null,
+      "publish_by": "2026-12-26",
+      "expires": "2027-01-21",
+      "status": "queued",
+      "priority": 1,
+      "related_hint": [
+        "songshen-2027"
+      ]
+    },
+    {
+      "slug": "lichun-2027",
+      "type": "festival",
+      "title_hint": "2027 立春是哪一天？為什麼生肖、安太歲常以立春為界",
+      "angle": "搜尋「立春 2027」「立春是幾號」的人想知道日期，以及為什麼有人說生肖、流年以立春而不是初一換年、立春有哪些民間習俗。安太歲頁只提到立春日期；這頁講節氣本身、和春節的差別、各說並存之處。",
+      "scene": "calendar",
+      "facts": {
+        "festivals": [
+          "start_spring",
+          "spring_festival"
+        ],
+        "dates": {
+          "lichun": {
+            "date": "2027-02-04",
+            "solar_term": "立春"
+          },
+          "chunjie": {
+            "date": "2027-02-06",
+            "festival": "spring_festival"
+          }
+        }
+      },
+      "event_date": "2027-02-04",
+      "not_before": null,
+      "publish_by": "2027-01-07",
+      "expires": "2027-02-02",
+      "status": "queued",
+      "priority": 2,
+      "related_hint": [
+        "an-taisui-2027"
+      ]
+    },
+    {
+      "slug": "chuxi-2027",
+      "type": "festival",
+      "title_hint": "2027 除夕拜拜：祭祖、拜地基主怎麼準備",
+      "angle": "搜尋「除夕拜拜」「除夕拜什麼」的人想知道除夕當天要拜哪些對象（神明、祖先、地基主）、大概什麼時段拜、供品與金紙怎麼分。送神頁只在表格列了除夕日期；這頁專講除夕當天。",
+      "scene": "censer",
+      "facts": {
+        "festivals": [
+          "new_year_eve",
+          "spring_festival"
+        ],
+        "dates": {
+          "chuxi": {
+            "date": "2027-02-05",
+            "festival": "new_year_eve"
+          },
+          "chunjie": {
+            "date": "2027-02-06",
+            "festival": "spring_festival"
+          }
+        }
+      },
+      "event_date": "2027-02-05",
+      "not_before": null,
+      "publish_by": "2027-01-08",
+      "expires": "2027-02-03",
+      "status": "queued",
+      "priority": 3,
+      "related_hint": [
+        "songshen-2027"
+      ]
+    },
+    {
+      "slug": "chunjie-zouchun-2027",
+      "type": "festival",
+      "title_hint": "2027 春節初一走春拜拜：去廟裡要注意什麼",
+      "angle": "搜尋「初一拜拜」「春節走春」「搶頭香」的人想知道大年初一去廟裡怎麼拜、人多時的禮節、新年求一支籤看看這一年的心情。和送神頁、安太歲頁不同：主題是新年第一次進廟。",
+      "scene": "qian",
+      "facts": {
+        "festivals": [
+          "spring_festival",
+          "new_year_eve"
+        ],
+        "dates": {
+          "chunjie": {
+            "date": "2027-02-06",
+            "festival": "spring_festival"
+          }
+        }
+      },
+      "event_date": "2027-02-06",
+      "not_before": null,
+      "publish_by": "2027-01-09",
+      "expires": "2027-02-04",
+      "status": "queued",
+      "priority": 4,
+      "related_hint": [
+        "qiuqian",
+        "songshen-2027"
+      ]
+    },
+    {
+      "slug": "chuwu-caishen-2027",
+      "type": "festival",
+      "title_hint": "2027 初五迎財神、開工拜拜：時間與供品",
+      "angle": "搜尋「初五迎財神」「開工拜拜」的人想知道初五是哪一天、商家開市與上班族開工怎麼拜、供品與金紙。送神頁只用一句話提到迎財神；這頁講開工與財神（財神爺），不重寫接神。",
+      "scene": "censer",
+      "facts": {
+        "festivals": [
+          "spring_festival"
+        ],
+        "deities": [
+          "zhaogongming",
+          "tudigong"
+        ],
+        "dates": {
+          "chuwu": {
+            "date": "2027-02-10",
+            "lunar": [
+              1,
+              5
+            ]
+          }
+        }
+      },
+      "event_date": "2027-02-10",
+      "not_before": null,
+      "publish_by": "2027-01-13",
+      "expires": "2027-02-08",
+      "status": "queued",
+      "priority": 5,
+      "related_hint": [
+        "songshen-2027"
+      ]
+    },
+    {
+      "slug": "qingshui-shengdan-2027",
+      "type": "birthday",
+      "title_hint": "2027 清水祖師聖誕：日期與祝壽習俗",
+      "angle": "搜尋「清水祖師生日」「祖師公聖誕」的人想知道今年是哪一天、信眾怎麼去祝壽、祖師公的由來與落鼻祖師的說法。各地祭典日期不同要寫明。",
+      "scene": "censer",
+      "facts": {
+        "festivals": [
+          "qingshui_birthday"
+        ],
+        "deities": [
+          "qingshui"
+        ],
+        "dates": {
+          "qingshui": {
+            "date": "2027-02-11",
+            "festival": "qingshui_birthday"
+          }
+        }
+      },
+      "event_date": "2027-02-11",
+      "not_before": null,
+      "publish_by": "2027-01-14",
+      "expires": "2027-02-09",
+      "status": "queued",
+      "priority": 6
+    },
+    {
+      "slug": "tiangong-sheng-2027",
+      "type": "birthday",
+      "title_hint": "2027 天公生拜拜：初九拜天公的時間與供品",
+      "angle": "搜尋「天公生」「拜天公」的人想知道今年天公生是哪一天、為什麼常在前一晚子時開始拜、頂桌下桌怎麼擺、供品與天金。安太歲頁只列了日期；這頁專講拜天公本身。",
+      "scene": "censer",
+      "facts": {
+        "festivals": [
+          "yuhuang_birthday"
+        ],
+        "deities": [
+          "yuhuang"
+        ],
+        "dates": {
+          "tiangong": {
+            "date": "2027-02-14",
+            "festival": "yuhuang_birthday"
+          }
+        }
+      },
+      "event_date": "2027-02-14",
+      "not_before": null,
+      "publish_by": "2027-01-17",
+      "expires": "2027-02-12",
+      "status": "queued",
+      "priority": 7,
+      "related_hint": [
+        "an-taisui-2027"
+      ]
+    },
+    {
+      "slug": "yuanxiao-2027",
+      "type": "festival",
+      "title_hint": "2027 元宵節拜拜：上元天官聖誕拜什麼",
+      "angle": "搜尋「元宵節拜拜」「元宵拜什麼」的人想知道元宵是哪一天、上元天官大帝（三官大帝）聖誕怎麼拜、臨水夫人也在同一天、湯圓與花燈之外的拜拜習俗。不寫安太歲（已有頁）。",
+      "scene": "calendar",
+      "facts": {
+        "festivals": [
+          "lantern_festival",
+          "sanguan_heaven_birthday",
+          "linshui_birthday"
+        ],
+        "deities": [
+          "sanguan",
+          "linshui"
+        ],
+        "dates": {
+          "yuanxiao": {
+            "date": "2027-02-20",
+            "festival": "lantern_festival"
+          }
+        }
+      },
+      "event_date": "2027-02-20",
+      "not_before": null,
+      "publish_by": "2027-01-23",
+      "expires": "2027-02-18",
+      "status": "queued",
+      "priority": 8,
+      "related_hint": [
+        "an-taisui-2027"
+      ]
+    },
+    {
+      "slug": "tudigong-shengdan-2027",
+      "type": "birthday",
+      "title_hint": "2027 土地公聖誕與頭牙：哪一天、怎麼拜",
+      "angle": "搜尋「土地公生日」「頭牙拜拜」的人想知道今年二月初二是哪一天、土地公聖誕與頭牙同一天的意思、商家與家裡怎麼準備。和尾牙頁、做牙頁、土地公主神頁要寫出不同內容：這頁講這一天的祝壽與頭牙。",
+      "scene": "censer",
+      "facts": {
+        "festivals": [
+          "tudigong_birthday",
+          "first_tooth"
+        ],
+        "deities": [
+          "tudigong"
+        ],
+        "dates": {
+          "day": {
+            "date": "2027-03-09",
+            "festival": "tudigong_birthday"
+          }
+        }
+      },
+      "event_date": "2027-03-09",
+      "not_before": "2027-01-12",
+      "publish_by": "2027-02-09",
+      "expires": "2027-03-07",
+      "status": "queued",
+      "priority": 20
+    },
+    {
+      "slug": "wenchang-shengdan-2027",
+      "type": "birthday",
+      "title_hint": "2027 文昌帝君聖誕：考生拜文昌的時間與準備",
+      "angle": "搜尋「文昌帝君生日」「拜文昌」的人多半是考生或家長，想知道聖誕是哪一天、拜文昌常見準備（准考證影本、蔥、芹菜、包子粽子等諧音供品）、各廟登記方式不同。不承諾考試結果。",
+      "scene": "censer",
+      "facts": {
+        "festivals": [
+          "wenchang_birthday"
+        ],
+        "deities": [
+          "wenchang"
+        ],
+        "dates": {
+          "day": {
+            "date": "2027-03-10",
+            "festival": "wenchang_birthday"
+          }
+        }
+      },
+      "event_date": "2027-03-10",
+      "not_before": "2027-01-13",
+      "publish_by": "2027-02-10",
+      "expires": "2027-03-08",
+      "status": "queued",
+      "priority": 21
+    },
+    {
+      "slug": "guanyin-shengdan-2027",
+      "type": "birthday",
+      "title_hint": "2027 觀音菩薩聖誕：哪一天、怎麼拜、吃素的習俗",
+      "angle": "搜尋「觀音生日」「觀世音菩薩聖誕」的人想知道今年是哪一天、為什麼一年有三個觀音紀念日（聖誕、成道、出家）、供品多以素果鮮花為主。",
+      "scene": "censer",
+      "facts": {
+        "festivals": [
+          "guanyin_birthday",
+          "guanyin_enlightenment",
+          "guanyin_renunciation"
+        ],
+        "deities": [
+          "guanyin"
+        ],
+        "dates": {
+          "day": {
+            "date": "2027-03-26",
+            "festival": "guanyin_birthday"
+          }
+        }
+      },
+      "event_date": "2027-03-26",
+      "not_before": "2027-01-29",
+      "publish_by": "2027-02-26",
+      "expires": "2027-03-24",
+      "status": "queued",
+      "priority": 22
+    },
+    {
+      "slug": "qingming-2027",
+      "type": "festival",
+      "title_hint": "2027 清明節是哪一天？掃墓與在家祭祖的準備",
+      "angle": "搜尋「清明節 2027」「清明拜拜」的人想知道國曆日期、掃墓與在家祭祖的差別、常見供品與潤餅、各族群（閩南、客家）掃墓時間不同。",
+      "scene": "calendar",
+      "facts": {
+        "festivals": [
+          "pure_brightness"
+        ],
+        "dates": {
+          "day": {
+            "date": "2027-04-05",
+            "solar_term": "清明"
+          }
+        }
+      },
+      "event_date": "2027-04-05",
+      "not_before": "2027-02-08",
+      "publish_by": "2027-03-08",
+      "expires": "2027-04-03",
+      "status": "queued",
+      "priority": 23
+    },
+    {
+      "slug": "xuantian-shengdan-2027",
+      "type": "birthday",
+      "title_hint": "2027 玄天上帝聖誕：三月初三拜上帝公",
+      "angle": "搜尋「玄天上帝生日」「上帝公聖誕」的人想知道今年是哪一天、祝壽與進香的常見做法、玄天上帝的形象（踏龜蛇）。九月初九飛昇紀念另說明不混為生日。",
+      "scene": "censer",
+      "facts": {
+        "festivals": [
+          "xuantian_birthday"
+        ],
+        "deities": [
+          "xuantian"
+        ],
+        "dates": {
+          "day": {
+            "date": "2027-04-09",
+            "festival": "xuantian_birthday"
+          }
+        }
+      },
+      "event_date": "2027-04-09",
+      "not_before": "2027-02-12",
+      "publish_by": "2027-03-12",
+      "expires": "2027-04-07",
+      "status": "queued",
+      "priority": 24
+    },
+    {
+      "slug": "baosheng-shengdan-2027",
+      "type": "birthday",
+      "title_hint": "2027 保生大帝聖誕：大道公生日怎麼拜",
+      "angle": "搜尋「保生大帝生日」「大道公生」的人想知道今年是哪一天、保生大帝是誰、祝壽與廟會活動。保生大帝與醫藥傳說有關，但頁面不寫治病，要寫『身體不適請就醫』。",
+      "scene": "censer",
+      "facts": {
+        "festivals": [
+          "baosheng_birthday",
+          "zhaogongming_birthday"
+        ],
+        "deities": [
+          "baosheng"
+        ],
+        "dates": {
+          "day": {
+            "date": "2027-04-21",
+            "festival": "baosheng_birthday"
+          }
+        }
+      },
+      "event_date": "2027-04-21",
+      "not_before": "2027-02-24",
+      "publish_by": "2027-03-24",
+      "expires": "2027-04-19",
+      "status": "queued",
+      "priority": 25
+    },
+    {
+      "slug": "zhusheng-shengdan-2027",
+      "type": "birthday",
+      "title_hint": "2027 註生娘娘聖誕：求子、拜註生娘娘怎麼準備",
+      "angle": "搜尋「註生娘娘生日」「拜註生娘娘」的人多半在求子或祈求孕產平安，想知道聖誕日期與常見拜法、供品（如鮮花、油飯）。語氣溫和，不承諾結果，提醒同時尋求醫療專業。",
+      "scene": "censer",
+      "facts": {
+        "festivals": [
+          "zhusheng_birthday"
+        ],
+        "deities": [
+          "zhusheng"
+        ],
+        "dates": {
+          "day": {
+            "date": "2027-04-26",
+            "festival": "zhusheng_birthday"
+          }
+        }
+      },
+      "event_date": "2027-04-26",
+      "not_before": "2027-03-01",
+      "publish_by": "2027-03-29",
+      "expires": "2027-04-24",
+      "status": "queued",
+      "priority": 26
+    },
+    {
+      "slug": "mazu-shengdan-2027",
+      "type": "birthday",
+      "title_hint": "2027 媽祖聖誕：三月廿三拜媽祖、遶境與進香",
+      "angle": "搜尋「媽祖生日」「媽祖聖誕 2027」的人想知道今年是哪一天、為什麼三月被稱為「瘋媽祖」、遶境進香與在地廟宇祝壽的差別。遶境日期每年由各廟另行公告，不可寫死。",
+      "scene": "censer",
+      "facts": {
+        "festivals": [
+          "mazu_birthday",
+          "mazu_ascension"
+        ],
+        "deities": [
+          "mazu"
+        ],
+        "dates": {
+          "day": {
+            "date": "2027-04-29",
+            "festival": "mazu_birthday"
+          }
+        }
+      },
+      "event_date": "2027-04-29",
+      "not_before": "2027-03-04",
+      "publish_by": "2027-04-01",
+      "expires": "2027-04-27",
+      "status": "queued",
+      "priority": 27
+    },
+    {
+      "slug": "baibai-shunxu",
+      "type": "howto",
+      "title_hint": "拜拜順序：進廟先拜哪裡、香爐一個一個怎麼拜",
+      "angle": "第一次自己進廟的人想知道從哪個門進、先拜天公爐再拜主神、陪祀神的順序、香插哪裡。和求籤、擲筊頁不同：只講上香動線。",
+      "scene": "censer",
+      "facts": {},
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 40
+    },
+    {
+      "slug": "jinzhi-zhonglei",
+      "type": "howto",
+      "title_hint": "金紙怎麼分？天金、壽金、刈金、福金、銀紙用在哪",
+      "angle": "搜尋「金紙種類」「拜神明用什麼金紙」的人想知道各種金紙給哪一類對象、拜祖先與好兄弟用銀紙、到廟裡怎麼問。各地名稱不同要寫明。",
+      "scene": "censer",
+      "facts": {},
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 41
+    },
+    {
+      "slug": "gongpin-shuiguo",
+      "type": "howto",
+      "title_hint": "拜拜供品怎麼準備？水果、餅乾、葷素的常見講究",
+      "angle": "搜尋「拜拜水果」「拜拜不能用什麼水果」的人想知道常見供品、哪些水果有人避開與原因（說法不一）、拜完供品怎麼處理。",
+      "scene": "censer",
+      "facts": {},
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 42
+    },
+    {
+      "slug": "xiang-jizhi",
+      "type": "howto",
+      "title_hint": "拜拜要拿幾支香？單數雙數、怎麼插香",
+      "angle": "搜尋「拜拜幾支香」「插香」的人想知道一支、三支或依香爐數的說法、怎麼拿香與插香、香斷了怎麼辦。各廟規定不同，很多廟已減香、一爐一香。",
+      "scene": "censer",
+      "facts": {},
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 43
+    },
+    {
+      "slug": "chuyi-shiwu",
+      "type": "howto",
+      "title_hint": "初一十五拜拜：拜什麼、幾點拜、要吃素嗎",
+      "angle": "搜尋「初一十五拜拜」的人想知道每月初一、十五在家或去廟裡怎麼拜、供品、吃早齋的習俗。與做牙（初二、十六）分開寫。",
+      "scene": "calendar",
+      "facts": {
+        "festivals": [
+          "monthly_first",
+          "monthly_fifteenth"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 44
+    },
+    {
+      "slug": "zuoya-chuer-shiliu",
+      "type": "howto",
+      "title_hint": "初二、十六做牙：拜土地公與拜門口怎麼準備",
+      "angle": "搜尋「初二十六拜拜」「做牙」的人多是開店的人，想知道做牙的由來、拜土地公與拜門口地基主／好兄弟的差別、時間與供品。和尾牙頁、土地公聖誕頁不同：講每月的例行做牙。",
+      "scene": "calendar",
+      "facts": {
+        "festivals": [
+          "monthly_second_tooth",
+          "monthly_sixteenth_tooth",
+          "first_tooth",
+          "last_tooth"
+        ],
+        "deities": [
+          "tudigong"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 45
+    },
+    {
+      "slug": "zhao-shenming",
+      "type": "howto",
+      "title_hint": "不知道該拜哪位神明？依心事找對應的神明",
+      "angle": "搜尋「求姻緣拜誰」「考試拜哪個神」的人想知道不同心事民間常找哪位神明，用表格整理。要寫『各神明都可以稟告，不是只能找一位』，不排名、不說哪位比較靈。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "yuelao",
+          "wenchang",
+          "zhaogongming",
+          "zhusheng",
+          "mazu",
+          "guansheng",
+          "tudigong"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 46
+    },
+    {
+      "slug": "zai-jia-baibai",
+      "type": "howto",
+      "title_hint": "在家拜拜怎麼拜？沒有神桌、租屋也能做的事",
+      "angle": "搜尋「在家拜拜」「沒有神桌怎麼拜」的人住在外地或租屋，想知道不設神桌也能表達心意的方式、陽台拜拜的注意事項（安全、鄰居、用火）。",
+      "scene": "censer",
+      "facts": {},
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 47
+    },
+    {
+      "slug": "jinmiao-liyi",
+      "type": "howto",
+      "title_hint": "進廟拜拜的禮節：穿著、拍照、龍邊虎邊與常見禁忌",
+      "angle": "第一次進廟的人想知道從龍邊（右側）進、虎邊出、門檻不踩、拍照與說話的禮節、民間禁忌各廟說法不同。生理期、喪期等說法要寫成『各廟不同，可詢問廟方』，不下定論。",
+      "scene": "censer",
+      "facts": {},
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 48
+    },
+    {
+      "slug": "xuyuan-huanyuan",
+      "type": "howto",
+      "title_hint": "許願與還願：跟神明說什麼、願望成了怎麼還",
+      "angle": "搜尋「還願怎麼還」「許願要說什麼」的人想知道許願時怎麼說、還願的常見方式（回廟道謝、上香、供品、做好事），不能寫捐款或任何禁用字，也不暗示要花錢才有效。與擲筊頁的『稟告』段不同：重點是願與還。",
+      "scene": "main_hall",
+      "facts": {},
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 49
+    },
+    {
+      "slug": "xiaxia-qian",
+      "type": "howto",
+      "title_hint": "求到下下籤怎麼辦？籤詩好壞怎麼看",
+      "angle": "搜尋「下下籤」「抽到壞籤」的人很焦慮，想知道下籤的意思、可以怎麼想、能不能再求。求籤頁 FAQ 只有一題；這頁展開，語氣安定，不嚇人也不保證轉好。",
+      "scene": "qian",
+      "facts": {},
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 50
+    },
+    {
+      "slug": "pinganfu",
+      "type": "howto",
+      "title_hint": "平安符怎麼戴？過期了、舊的怎麼處理",
+      "angle": "搜尋「平安符」「平安符怎麼處理」的人想知道怎麼帶在身上、能不能弄濕、有沒有期限、舊符送回廟裡化掉的常見做法。不宣稱效果。",
+      "scene": "censer",
+      "facts": {},
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 51
+    },
+    {
+      "slug": "jianshao-jinzhi",
+      "type": "howto",
+      "title_hint": "不燒金紙可以嗎？減燒、以米代金與集中焚燒",
+      "angle": "搜尋「不燒金紙」「以米代金」的人想知道各廟減香減金的做法、以米代金是什麼、在家的替代方式。不批評燒金紙的傳統，兩邊都尊重。與金紙種類頁不同：講減燒。",
+      "scene": "censer",
+      "facts": {},
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 52
+    },
+    {
+      "slug": "miaoyu-zenme-kan",
+      "type": "howto",
+      "title_hint": "廟宇怎麼看？三川殿、正殿、後殿與龍虎邊",
+      "angle": "對傳統廟宇好奇的人想知道建築分區、門神、龍柱、主祀與陪祀的位置，看懂一間廟。偏文化導覽，不指名任何真實廟宇。",
+      "scene": "main_hall",
+      "facts": {},
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 53
+    },
+    {
+      "slug": "falu",
+      "type": "howto",
+      "title_hint": "發爐是什麼意思？香爐突然起火怎麼辦",
+      "angle": "搜尋「發爐」的人剛遇到香爐起火很不安，想知道民間怎麼解讀（說法不一）、先處理安全、可以怎麼稟告。不製造恐慌、不說是凶是吉的定論。",
+      "scene": "censer",
+      "facts": {},
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 54
+    },
+    {
+      "slug": "baibai-shijian",
+      "type": "howto",
+      "title_hint": "拜拜什麼時候去？早上、晚上可以拜嗎",
+      "angle": "搜尋「拜拜時間」「晚上可以拜拜嗎」的人想知道廟宇開放時間、民間偏好早上的原因、晚上去的禮節、農曆七月的說法。各廟時間以公告為準。",
+      "scene": "censer",
+      "facts": {},
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 55
+    },
+    {
+      "slug": "shoujing",
+      "type": "howto",
+      "title_hint": "收驚是什麼？傳統收驚的過程與該注意的事",
+      "angle": "搜尋「收驚」的人多半是孩子受到驚嚇的家長，想知道收驚是什麼、廟裡怎麼做、要帶衣服或生辰。必寫：不能取代就醫，持續不適要看醫生；不寫治療效果。",
+      "scene": "censer",
+      "facts": {},
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 56
+    },
+    {
+      "slug": "xianshang-baibai",
+      "type": "howto",
+      "title_hint": "線上拜拜是什麼？和去廟裡有什麼不同",
+      "angle": "搜尋「線上拜拜」「網路拜拜」的人想知道線上拜拜是什麼、可以做什麼、不能取代什麼。要誠實：廟公由 AI 扮演、沒有實體廟宇、和任何宮廟無關；避免和首頁、faq.html 文字近重複。",
+      "scene": "censer",
+      "facts": {},
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 57
+    },
+    {
+      "slug": "qian-01",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 1 籤（甲子）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第1籤」「甲子籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 1
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 101,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-02",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 2 籤（甲寅）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第2籤」「甲寅籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 2
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 102,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-03",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 3 籤（甲辰）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第3籤」「甲辰籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 3
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 103,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-04",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 4 籤（甲午）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第4籤」「甲午籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 4
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 104,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-05",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 5 籤（甲申）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第5籤」「甲申籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 5
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 105,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-06",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 6 籤（甲戌）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第6籤」「甲戌籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 6
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 106,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-07",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 7 籤（乙丑）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第7籤」「乙丑籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 7
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 107,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-08",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 8 籤（乙卯）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第8籤」「乙卯籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 8
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 108,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-09",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 9 籤（乙巳）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第9籤」「乙巳籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 9
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 109,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-10",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 10 籤（乙未）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第10籤」「乙未籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 10
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 110,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-11",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 11 籤（乙酉）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第11籤」「乙酉籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 11
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 111,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-12",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 12 籤（乙亥）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第12籤」「乙亥籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 12
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 112,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-13",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 13 籤（丙子）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第13籤」「丙子籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 13
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 113,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-14",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 14 籤（丙寅）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第14籤」「丙寅籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 14
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 114,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-15",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 15 籤（丙辰）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第15籤」「丙辰籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 15
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 115,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-16",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 16 籤（丙午）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第16籤」「丙午籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 16
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 116,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-17",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 17 籤（丙申）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第17籤」「丙申籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 17
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 117,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-18",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 18 籤（丙戌）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第18籤」「丙戌籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 18
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 118,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-19",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 19 籤（丁丑）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第19籤」「丁丑籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 19
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 119,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-20",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 20 籤（丁卯）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第20籤」「丁卯籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 20
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 120,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-21",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 21 籤（丁巳）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第21籤」「丁巳籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 21
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 121,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-22",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 22 籤（丁未）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第22籤」「丁未籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 22
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 122,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-23",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 23 籤（丁酉）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第23籤」「丁酉籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 23
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 123,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-24",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 24 籤（丁亥）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第24籤」「丁亥籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 24
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 124,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-25",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 25 籤（戊子）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第25籤」「戊子籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 25
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 125,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-26",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 26 籤（戊寅）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第26籤」「戊寅籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 26
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 126,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-27",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 27 籤（戊辰）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第27籤」「戊辰籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 27
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 127,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-28",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 28 籤（戊午）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第28籤」「戊午籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 28
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 128,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-29",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 29 籤（戊申）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第29籤」「戊申籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 29
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 129,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-30",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 30 籤（戊戌）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第30籤」「戊戌籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 30
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 130,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-31",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 31 籤（己丑）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第31籤」「己丑籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 31
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 131,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-32",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 32 籤（己卯）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第32籤」「己卯籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 32
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 132,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-33",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 33 籤（己巳）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第33籤」「己巳籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 33
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 133,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-34",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 34 籤（己未）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第34籤」「己未籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 34
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 134,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-35",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 35 籤（己酉）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第35籤」「己酉籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 35
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 135,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-36",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 36 籤（己亥）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第36籤」「己亥籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 36
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 136,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-37",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 37 籤（庚子）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第37籤」「庚子籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 37
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 137,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-38",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 38 籤（庚寅）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第38籤」「庚寅籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 38
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 138,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-39",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 39 籤（庚辰）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第39籤」「庚辰籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 39
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 139,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-40",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 40 籤（庚午）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第40籤」「庚午籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 40
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 140,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-41",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 41 籤（庚申）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第41籤」「庚申籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 41
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 141,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-42",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 42 籤（庚戌）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第42籤」「庚戌籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 42
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 142,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-43",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 43 籤（辛丑）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第43籤」「辛丑籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 43
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 143,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-44",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 44 籤（辛卯）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第44籤」「辛卯籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 44
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 144,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-45",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 45 籤（辛巳）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第45籤」「辛巳籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 45
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 145,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-46",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 46 籤（辛未）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第46籤」「辛未籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 46
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 146,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-47",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 47 籤（辛酉）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第47籤」「辛酉籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 47
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 147,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-48",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 48 籤（辛亥）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第48籤」「辛亥籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 48
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 148,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-49",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 49 籤（壬子）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第49籤」「壬子籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 49
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 149,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-50",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 50 籤（壬寅）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第50籤」「壬寅籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 50
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 150,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-51",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 51 籤（壬辰）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第51籤」「壬辰籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 51
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 151,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-52",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 52 籤（壬午）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第52籤」「壬午籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 52
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 152,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-53",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 53 籤（壬申）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第53籤」「壬申籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 53
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 153,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-54",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 54 籤（壬戌）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第54籤」「壬戌籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 54
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 154,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-55",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 55 籤（癸丑）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第55籤」「癸丑籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 55
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 155,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-56",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 56 籤（癸卯）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第56籤」「癸卯籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 56
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 156,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-57",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 57 籤（癸巳）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第57籤」「癸巳籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 57
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 157,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-58",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 58 籤（癸未）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第58籤」「癸未籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 58
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 158,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-59",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 59 籤（癸酉）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第59籤」「癸酉籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 59
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 159,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "qian-60",
+      "type": "qian",
+      "title_hint": "六十甲子籤第 60 籤（癸亥）：籤詩白話與怎麼看",
+      "angle": "搜尋「六十甲子籤第60籤」「癸亥籤」的人剛求到這支籤，想知道四句在說什麼、問事業、感情、家庭、出外等常見問題可以怎麼想。以這支籤本身的意象寫白話，不套用其他籤的段落；典故各廟說法不同時要寫明。",
+      "scene": "qian",
+      "facts": {
+        "qian": 60
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 160,
+      "related_hint": [
+        "qiuqian"
+      ]
+    },
+    {
+      "slug": "deity-tudigong",
+      "type": "deity",
+      "title_hint": "土地公是誰？（福德正神）管什麼、怎麼拜",
+      "angle": "搜尋「土地公」「拜土地公」的人想知道：土地公是誰、管什麼、拜土地公常見供品與求財、求平安的稟告方式；不重寫做牙、尾牙、聖誕頁的日期內容。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "tudigong"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 200
+    },
+    {
+      "slug": "deity-wangye",
+      "type": "deity",
+      "title_hint": "王爺是誰？（千歲爺）管什麼、怎麼拜",
+      "angle": "搜尋「王爺」「拜王爺」的人想知道：王爺（千歲）是誰、為什麼有好幾位不同姓的王爺、王船祭典的由來、到王爺廟怎麼拜。domain 裡的『消災解厄』是禁用字，不可照抄。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "wangye"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 201
+    },
+    {
+      "slug": "deity-mazu",
+      "type": "deity",
+      "title_hint": "媽祖是誰？（天上聖母）管什麼、怎麼拜",
+      "angle": "搜尋「媽祖」「拜媽祖」的人想知道：媽祖是誰、天上聖母的由來、拜媽祖常見的祈求（出入平安、家人平安）、媽祖廟怎麼拜；不重寫聖誕頁的遶境日期。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "mazu"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 202
+    },
+    {
+      "slug": "deity-guanyin",
+      "type": "deity",
+      "title_hint": "觀世音菩薩是誰？（觀音菩薩）管什麼、怎麼拜",
+      "angle": "搜尋「觀世音菩薩」「拜觀世音菩薩」的人想知道：觀世音菩薩在台灣民間廟宇的形象、拜觀音常見的素供與心意、與佛寺禮儀的差別。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "guanyin"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 203
+    },
+    {
+      "slug": "deity-xuantian",
+      "type": "deity",
+      "title_hint": "玄天上帝是誰？（上帝公）管什麼、怎麼拜",
+      "angle": "搜尋「玄天上帝」「拜玄天上帝」的人想知道：玄天上帝（上帝公）是誰、踏龜蛇的形象、拜上帝公的常見祈求與做法。domain 的『消災解厄』不可照抄。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "xuantian"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 204
+    },
+    {
+      "slug": "deity-guansheng",
+      "type": "deity",
+      "title_hint": "關聖帝君是誰？（關公）管什麼、怎麼拜",
+      "angle": "搜尋「關聖帝君」「拜關聖帝君」的人想知道：關聖帝君（關公、恩主公）是誰、為什麼商家與很多行業拜關公、拜關公的常見做法。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "guansheng"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 205
+    },
+    {
+      "slug": "deity-nezha",
+      "type": "deity",
+      "title_hint": "中壇元帥是誰？（太子爺）管什麼、怎麼拜",
+      "angle": "搜尋「中壇元帥」「拜中壇元帥」的人想知道：中壇元帥（三太子）是誰、哪吒的故事、為什麼常有家長帶孩子拜三太子、常見供品（有人用糖果飲料）。domain 的『消災解厄』不可照抄。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "nezha"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 206
+    },
+    {
+      "slug": "deity-baosheng",
+      "type": "deity",
+      "title_hint": "保生大帝是誰？（大道公）管什麼、怎麼拜",
+      "angle": "搜尋「保生大帝」「拜保生大帝」的人想知道：保生大帝（大道公）是誰、吳真人的醫者傳說、拜大道公的常見做法；不寫治病，要寫身體不適請就醫。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "baosheng"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 207
+    },
+    {
+      "slug": "deity-wangmu",
+      "type": "deity",
+      "title_hint": "瑤池金母是誰？（王母娘娘）管什麼、怎麼拜",
+      "angle": "搜尋「瑤池金母」「拜瑤池金母」的人想知道：瑤池金母（王母娘娘）是誰、在台灣的信仰型態、拜金母的常見做法。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "wangmu"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 208
+    },
+    {
+      "slug": "deity-sanshan",
+      "type": "deity",
+      "title_hint": "三山國王是誰？（三山國王公）管什麼、怎麼拜",
+      "angle": "搜尋「三山國王」「拜三山國王」的人想知道：三山國王是誰、與客家族群的淵源、三位國王各有聖誕、怎麼拜。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "sanshan"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 209
+    },
+    {
+      "slug": "deity-shennong",
+      "type": "deity",
+      "title_hint": "神農大帝是誰？（五穀王）管什麼、怎麼拜",
+      "angle": "搜尋「神農大帝」「拜神農大帝」的人想知道：神農大帝（五穀王）是誰、農業與藥草的傳說、拜神農的常見做法；不寫治病。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "shennong"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 210
+    },
+    {
+      "slug": "deity-qingshui",
+      "type": "deity",
+      "title_hint": "清水祖師是誰？（祖師公）管什麼、怎麼拜",
+      "angle": "搜尋「清水祖師」「拜清水祖師」的人想知道：清水祖師（祖師公）是誰、烏面與落鼻祖師的傳說、怎麼拜；不重寫聖誕頁。domain 的『消災解厄』不可照抄。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "qingshui"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 211
+    },
+    {
+      "slug": "deity-yuhuang",
+      "type": "deity",
+      "title_hint": "玉皇大帝是誰？（天公）管什麼、怎麼拜",
+      "angle": "搜尋「玉皇大帝」「拜玉皇大帝」的人想知道：玉皇大帝（天公）是誰、為什麼廟裡第一個拜天公爐、天公的地位與拜法；不重寫天公生頁的日期與供品。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "yuhuang"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 212
+    },
+    {
+      "slug": "deity-jigong",
+      "type": "deity",
+      "title_hint": "濟公禪師是誰？（濟公）管什麼、怎麼拜",
+      "angle": "搜尋「濟公禪師」「拜濟公禪師」的人想知道：濟公禪師是誰、瘋癲和尚的故事、為什麼有人用酒或特別的供品拜濟公（各廟不同）。domain 的『消災解厄』不可照抄。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "jigong"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 213
+    },
+    {
+      "slug": "deity-guangze",
+      "type": "deity",
+      "title_hint": "廣澤尊王是誰？（郭聖王）管什麼、怎麼拜",
+      "angle": "搜尋「廣澤尊王」「拜廣澤尊王」的人想知道：廣澤尊王（郭聖王、翹腳王）是誰、翹腳的傳說、怎麼拜。domain 的『消災解厄』不可照抄。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "guangze"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 214
+    },
+    {
+      "slug": "deity-sanguan",
+      "type": "deity",
+      "title_hint": "三官大帝是誰？（三界公）管什麼、怎麼拜",
+      "angle": "搜尋「三官大帝」「拜三官大帝」的人想知道：三官大帝（三界公）是誰、天官地官水官與上中下元的關係、拜三界公的習俗；不重寫元宵頁。domain 的『消災解厄』不可照抄。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "sanguan"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 215
+    },
+    {
+      "slug": "deity-kaitai",
+      "type": "deity",
+      "title_hint": "開台聖王是誰？（鄭成功）管什麼、怎麼拜",
+      "angle": "搜尋「開台聖王」「拜開台聖王」的人想知道：開台聖王（鄭成功、國姓爺）為什麼成為台灣民間神明、相關廟宇祭典的文化背景、怎麼拜。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "kaitai"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 216
+    },
+    {
+      "slug": "deity-chenghuang",
+      "type": "deity",
+      "title_hint": "城隍爺是誰？（城隍）管什麼、怎麼拜",
+      "angle": "搜尋「城隍爺」「拜城隍爺」的人想知道：城隍爺是誰、地方守護與『公道』的信仰、城隍廟裡的文武判官與算盤、怎麼拜。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "chenghuang"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 217
+    },
+    {
+      "slug": "deity-dizang",
+      "type": "deity",
+      "title_hint": "地藏王菩薩是誰？（地藏菩薩）管什麼、怎麼拜",
+      "angle": "搜尋「地藏王菩薩」「拜地藏王菩薩」的人想知道：地藏王菩薩是誰、與追思先人、農曆七月的關係、拜地藏王的素供與心意。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "dizang"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 218
+    },
+    {
+      "slug": "deity-kaizhang",
+      "type": "deity",
+      "title_hint": "開漳聖王是誰？（陳聖王）管什麼、怎麼拜",
+      "angle": "搜尋「開漳聖王」「拜開漳聖王」的人想知道：開漳聖王（陳元光）是誰、與漳州移民的淵源、怎麼拜。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "kaizhang"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 219
+    },
+    {
+      "slug": "deity-jiutianxuannu",
+      "type": "deity",
+      "title_hint": "九天玄女是誰？（九天娘娘）管什麼、怎麼拜",
+      "angle": "搜尋「九天玄女」「拜九天玄女」的人想知道：九天玄女是誰、為什麼被不少行業奉為守護神、怎麼拜。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "jiutianxuannu"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 220
+    },
+    {
+      "slug": "deity-ludongbin",
+      "type": "deity",
+      "title_hint": "孚佑帝君是誰？（呂洞賓）管什麼、怎麼拜",
+      "angle": "搜尋「孚佑帝君」「拜孚佑帝君」的人想知道：孚佑帝君（呂洞賓）是誰、八仙故事、民間『情侶不拜呂洞賓』的說法怎麼看（說法而已）、怎麼拜。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "ludongbin"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 221
+    },
+    {
+      "slug": "deity-linshui",
+      "type": "deity",
+      "title_hint": "臨水夫人是誰？（陳靖姑）管什麼、怎麼拜",
+      "angle": "搜尋「臨水夫人」「拜臨水夫人」的人想知道：臨水夫人（陳靖姑）是誰、婦女與孩子的守護信仰、怎麼拜；不承諾求子結果。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "linshui"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 222
+    },
+    {
+      "slug": "deity-zhaogongming",
+      "type": "deity",
+      "title_hint": "財神爺是誰？（趙公明）管什麼、怎麼拜",
+      "angle": "搜尋「財神爺」「拜財神爺」的人想知道：財神爺（趙公明、武財神）是誰、文財神武財神的說法、拜財神的常見供品與心態；不承諾發財，不重寫初五迎財神頁。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "zhaogongming"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 223
+    },
+    {
+      "slug": "deity-zhusheng",
+      "type": "deity",
+      "title_hint": "註生娘娘是誰？（註生媽）管什麼、怎麼拜",
+      "angle": "搜尋「註生娘娘」「拜註生娘娘」的人想知道：註生娘娘是誰、十二婆姐、求子與孩子平安的信仰、怎麼拜；不承諾結果，不重寫聖誕頁。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "zhusheng"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 224
+    },
+    {
+      "slug": "deity-wenchang",
+      "type": "deity",
+      "title_hint": "文昌帝君是誰？（梓潼帝君）管什麼、怎麼拜",
+      "angle": "搜尋「文昌帝君」「拜文昌帝君」的人想知道：文昌帝君是誰、和魁星、孔子的差別、拜文昌的準備；不承諾考試結果，不重寫聖誕頁。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "wenchang"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 225
+    },
+    {
+      "slug": "deity-huye",
+      "type": "deity",
+      "title_hint": "虎爺是誰？（虎爺公）管什麼、怎麼拜",
+      "angle": "搜尋「虎爺」「拜虎爺」的人想知道：虎爺是誰、為什麼在神桌下、民間用生雞蛋或咬錢的說法、孩子與虎爺；說法而已，不保證。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "huye"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 226
+    },
+    {
+      "slug": "deity-kuixing",
+      "type": "deity",
+      "title_hint": "魁星是誰？（大魁星君）管什麼、怎麼拜",
+      "angle": "搜尋「魁星」「拜魁星」的人想知道：魁星是誰、『魁星踢斗』的形象、和文昌帝君一起被考生拜的由來；不承諾考試結果。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "kuixing"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 227
+    },
+    {
+      "slug": "deity-yuelao",
+      "type": "deity",
+      "title_hint": "月下老人是誰？（月老）管什麼、怎麼拜",
+      "angle": "搜尋「月下老人」「拜月下老人」的人想知道：月下老人是誰、求紅線的常見步驟與準備（喜糖、鉛錢等各廟不同）、求到之後怎麼還願；不承諾姻緣結果。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "yuelao"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 228
+    },
+    {
+      "slug": "deity-huatuo",
+      "type": "deity",
+      "title_hint": "華佗仙師是誰？（華佗）管什麼、怎麼拜",
+      "angle": "搜尋「華佗仙師」「拜華佗仙師」的人想知道：華佗仙師是誰、醫神信仰的由來、怎麼拜；不寫治病，要寫身體不適請就醫。",
+      "scene": "pick",
+      "facts": {
+        "deities": [
+          "huatuo"
+        ]
+      },
+      "event_date": null,
+      "not_before": null,
+      "publish_by": null,
+      "expires": null,
+      "status": "queued",
+      "priority": 229
+    }
+  ]
+}
