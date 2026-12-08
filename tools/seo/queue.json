@@ -119,11 +119,12 @@
       "not_before": null,
       "publish_by": "2026-12-26",
       "expires": "2027-01-21",
-      "status": "queued",
+      "status": "published",
       "priority": 1,
       "related_hint": [
         "songshen-2027"
-      ]
+      ],
+      "published": "2026-12-08"
     },
     {
       "slug": "lichun-2027",
@@ -151,11 +152,12 @@
       "not_before": null,
       "publish_by": "2027-01-07",
       "expires": "2027-02-02",
-      "status": "queued",
+      "status": "published",
       "priority": 2,
       "related_hint": [
         "an-taisui-2027"
-      ]
+      ],
+      "published": "2026-12-08"
     },
     {
       "slug": "chuxi-2027",
@@ -183,11 +185,12 @@
       "not_before": null,
       "publish_by": "2027-01-08",
       "expires": "2027-02-03",
-      "status": "queued",
+      "status": "published",
       "priority": 3,
       "related_hint": [
         "songshen-2027"
-      ]
+      ],
+      "published": "2026-12-08"
     },
     {
       "slug": "chunjie-zouchun-2027",
