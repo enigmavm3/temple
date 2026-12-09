@@ -112,7 +112,7 @@ def header(current="", absolute=False, pre=None):
   <a class="brand" href="{home}" aria-label="蓬萊仙闕首頁"><span class="seal" aria-hidden="true">仙</span><span class="brand-name">蓬萊仙闕</span></a>
   <nav class="nav" aria-label="主選單">
     {a("features.html", "功能", "features")}
-    {a("plans.html", "收費", "plans")}
+    {a("guide/", "拜拜指南", "guide")}
     {a("faq.html", "常見問題", "faq")}
     <a class="btn btn-line nav-cta" href="{LINE}" rel="noopener" data-cta="header">加 LINE 好友</a>
   </nav>

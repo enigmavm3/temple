@@ -459,7 +459,7 @@ def render_index(pages) -> str:
         groups.append(f'    <h2 class="h-sub">{tname}</h2>\n    <ul class="guide-list">\n{items}\n    </ul>')
     body = "\n".join(groups)
     return head(path=INDEX_PATH, title=INDEX_TITLE, desc=INDEX_DESC, extra=crumbs(INDEX_PATH, "拜拜指南"), pre=PRE) \
-        + header(pre=PRE) + f"""
+        + header("guide", pre=PRE) + f"""
 <main id="main">
 <header class="page-head">
   <div class="wrap page-head-in">
