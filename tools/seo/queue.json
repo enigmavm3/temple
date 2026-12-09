@@ -214,12 +214,13 @@
       "not_before": null,
       "publish_by": "2027-01-09",
       "expires": "2027-02-04",
-      "status": "queued",
+      "status": "published",
       "priority": 4,
       "related_hint": [
         "qiuqian",
         "songshen-2027"
-      ]
+      ],
+      "published": "2026-12-09"
     },
     {
       "slug": "chuwu-caishen-2027",
@@ -249,11 +250,12 @@
       "not_before": null,
       "publish_by": "2027-01-13",
       "expires": "2027-02-08",
-      "status": "queued",
+      "status": "published",
       "priority": 5,
       "related_hint": [
         "songshen-2027"
-      ]
+      ],
+      "published": "2026-12-09"
     },
     {
       "slug": "qingshui-shengdan-2027",
@@ -279,8 +281,9 @@
       "not_before": null,
       "publish_by": "2027-01-14",
       "expires": "2027-02-09",
-      "status": "queued",
-      "priority": 6
+      "status": "published",
+      "priority": 6,
+      "published": "2026-12-09"
     },
     {
       "slug": "tiangong-sheng-2027",
