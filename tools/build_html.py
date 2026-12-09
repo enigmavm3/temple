@@ -95,11 +95,10 @@ preload = (f'<link rel="preload" as="image" type="image/webp" image{HERO_M.repla
            f'<link rel="preload" as="image" type="image/webp" image{HERO_D.replace(" sizes", " imagesizes")} media="(min-width: 900px)" fetchpriority="high">\n'
            + ld(org))
 
-# 首頁四題：常見問題頁答案的精簡版（意思相同），完整版在 faq.html
+# 首頁三題：常見問題頁答案的精簡版（意思相同），完整版在 faq.html
 HOME_FAQ = [
     ("這是真的廟嗎？", "不是。這是線上的儀式體驗，沒有實體廟宇，也與任何真實宮廟或宗教團體無關；廟裡的場景是繪製的圖像。"),
     ("廟公是真人嗎？", "不是，廟公由 AI 扮演。他陪你把事情想清楚、替你講解籤詩，但不代神明發言，也不替任何結果打包票。"),
-    ("要錢嗎？", "進廟、上香、擲筊、求籤都不用錢，每天也有幾次可以跟廟公說話。蓋廟費、線香、金紙、問事費與光明燈是付費項目。"),
     ("我說的話，誰看得到？", "加密保存，只用來回覆你。回覆時內容會交給 AI 模型供應商處理，但不含你的 LINE 識別碼與姓名；不會出售，也不拿去做其他行銷。在聊天室輸入「刪除我的資料」就能清掉。"),
 ]
 
@@ -127,7 +126,7 @@ index = head(path="", title=INDEX_TITLE, desc=INDEX_DESC, extra=preload, body_cl
       <article class="scroll"><h3>祈福</h3><p>在心裡默念一個名字，為掛念的人上一炷香、燒一份金紙。</p><span class="scroll-seal" aria-hidden="true">福</span></article>
       <article class="scroll"><h3>問方向</h3><p>拿不定主意時，擲個筊、求支籤，廟公陪你把事情想清楚。</p><span class="scroll-seal" aria-hidden="true">問</span></article>
     </div>
-    <p class="scrolls-note">也可以在燈牆為掛念的人點一盞燈（點燈為付費項目）。<br>擲筊、求籤的結果與有沒有付費無關；怎麼選，仍由你自己決定。</p>
+    <p class="scrolls-note">擲筊、求籤的結果與有沒有付費無關；怎麼選，仍由你自己決定。</p>
   </div>
 </section>
 
