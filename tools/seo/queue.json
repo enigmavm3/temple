@@ -309,11 +309,12 @@
       "not_before": null,
       "publish_by": "2027-01-17",
       "expires": "2027-02-12",
-      "status": "queued",
+      "status": "published",
       "priority": 7,
       "related_hint": [
         "an-taisui-2027"
-      ]
+      ],
+      "published": "2026-12-11"
     },
     {
       "slug": "yuanxiao-2027",
@@ -342,11 +343,12 @@
       "not_before": null,
       "publish_by": "2027-01-23",
       "expires": "2027-02-18",
-      "status": "queued",
+      "status": "published",
       "priority": 8,
       "related_hint": [
         "an-taisui-2027"
-      ]
+      ],
+      "published": "2026-12-11"
     },
     {
       "slug": "tudigong-shengdan-2027",
@@ -577,8 +579,9 @@
       "not_before": null,
       "publish_by": null,
       "expires": null,
-      "status": "queued",
-      "priority": 40
+      "status": "published",
+      "priority": 40,
+      "published": "2026-12-11"
     },
     {
       "slug": "jinzhi-zhonglei",
