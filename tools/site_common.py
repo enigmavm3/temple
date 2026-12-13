@@ -21,7 +21,7 @@ def fonts(pre=""):
     return f'<link rel="preload" href="{pre}fonts/kai-hero.woff2" as="font" type="font/woff2" crossorigin>'
 
 
-GA_ID = "G-6KMVJK1X1X"
+GA_ID = "G-M45KEY3D4Q"
 # 點到 LINE 連結時送出事件；cta_position 取最近的 data-cta，沒有就用所在區塊的 id，再沒有就是 other。
 #   line_click：加好友連結（line.me、lin.ee）
 #   liff_click：直接開 LINE 內產品的連結（liff.line.me；網址也含 line.me，所以用 hostname 分開，不會重複送）

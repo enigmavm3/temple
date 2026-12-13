@@ -142,7 +142,7 @@ python -m unittest discover -s tools/tests -v    # 或 python -m pytest tools/te
 
 ## 流量追蹤（Google Analytics 4）
 
-- 每頁（含 404）`<head>` 都有 gtag，評估 ID `G-6KMVJK1X1X`，與同公司其他官網共用（同網域 triplehai.com，以路徑 `/temple/` 區分產品）。寫法比照觀微閣官網。片段在 `tools/site_common.py` 的 `GA`（所有頁面共用）。
+- 每頁（含 404）`<head>` 都有 gtag，評估 ID `G-M45KEY3D4Q`，是蓬萊仙闕自己的 GA4 資源「蓬萊仙闕官網」（資源編號 569534996，2026-12-13 起；之前與觀微閣官網共用 `G-6KMVJK1X1X`，舊數據留在觀微閣官網資源）。寫法比照觀微閣官網。片段在 `tools/site_common.py` 的 `GA`（所有頁面共用）。
 - 事件 `line_click`：點到加好友連結（`a[href*="line.me"]`、`a[href*="lin.ee"]`，但不含 `liff.line.me`）時送出，參數：
   - `link_url`：連結網址
   - `page_path`：所在頁面路徑（`location.pathname`）
