@@ -594,8 +594,9 @@
       "not_before": null,
       "publish_by": null,
       "expires": null,
-      "status": "queued",
-      "priority": 41
+      "status": "published",
+      "priority": 41,
+      "published": "2026-12-14"
     },
     {
       "slug": "gongpin-shuiguo",
@@ -608,8 +609,9 @@
       "not_before": null,
       "publish_by": null,
       "expires": null,
-      "status": "queued",
-      "priority": 42
+      "status": "published",
+      "priority": 42,
+      "published": "2026-12-14"
     },
     {
       "slug": "xiang-jizhi",
@@ -622,8 +624,9 @@
       "not_before": null,
       "publish_by": null,
       "expires": null,
-      "status": "queued",
-      "priority": 43
+      "status": "published",
+      "priority": 43,
+      "published": "2026-12-14"
     },
     {
       "slug": "chuyi-shiwu",
