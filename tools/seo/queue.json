@@ -644,8 +644,9 @@
       "not_before": null,
       "publish_by": null,
       "expires": null,
-      "status": "queued",
-      "priority": 44
+      "status": "published",
+      "priority": 44,
+      "published": "2026-12-16"
     },
     {
       "slug": "zuoya-chuer-shiliu",
@@ -668,8 +669,9 @@
       "not_before": null,
       "publish_by": null,
       "expires": null,
-      "status": "queued",
-      "priority": 45
+      "status": "published",
+      "priority": 45,
+      "published": "2026-12-16"
     },
     {
       "slug": "zhao-shenming",
@@ -692,8 +694,9 @@
       "not_before": null,
       "publish_by": null,
       "expires": null,
-      "status": "queued",
-      "priority": 46
+      "status": "published",
+      "priority": 46,
+      "published": "2026-12-16"
     },
     {
       "slug": "zai-jia-baibai",
