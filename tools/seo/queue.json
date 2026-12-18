@@ -709,8 +709,9 @@
       "not_before": null,
       "publish_by": null,
       "expires": null,
-      "status": "queued",
-      "priority": 47
+      "status": "published",
+      "priority": 47,
+      "published": "2026-12-18"
     },
     {
       "slug": "jinmiao-liyi",
@@ -723,8 +724,9 @@
       "not_before": null,
       "publish_by": null,
       "expires": null,
-      "status": "queued",
-      "priority": 48
+      "status": "published",
+      "priority": 48,
+      "published": "2026-12-18"
     },
     {
       "slug": "xuyuan-huanyuan",
@@ -737,8 +739,9 @@
       "not_before": null,
       "publish_by": null,
       "expires": null,
-      "status": "queued",
-      "priority": 49
+      "status": "published",
+      "priority": 49,
+      "published": "2026-12-18"
     },
     {
       "slug": "xiaxia-qian",
