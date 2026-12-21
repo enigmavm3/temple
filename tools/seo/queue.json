@@ -754,8 +754,9 @@
       "not_before": null,
       "publish_by": null,
       "expires": null,
-      "status": "queued",
-      "priority": 50
+      "status": "published",
+      "priority": 50,
+      "published": "2026-12-21"
     },
     {
       "slug": "pinganfu",
@@ -768,8 +769,9 @@
       "not_before": null,
       "publish_by": null,
       "expires": null,
-      "status": "queued",
-      "priority": 51
+      "status": "published",
+      "priority": 51,
+      "published": "2026-12-21"
     },
     {
       "slug": "jianshao-jinzhi",
@@ -782,8 +784,9 @@
       "not_before": null,
       "publish_by": null,
       "expires": null,
-      "status": "queued",
-      "priority": 52
+      "status": "published",
+      "priority": 52,
+      "published": "2026-12-21"
     },
     {
       "slug": "miaoyu-zenme-kan",
