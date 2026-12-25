@@ -844,8 +844,9 @@
       "not_before": null,
       "publish_by": null,
       "expires": null,
-      "status": "queued",
-      "priority": 56
+      "status": "published",
+      "priority": 56,
+      "published": "2026-12-25"
     },
     {
       "slug": "xianshang-baibai",
@@ -858,8 +859,9 @@
       "not_before": null,
       "publish_by": null,
       "expires": null,
-      "status": "queued",
-      "priority": 57
+      "status": "published",
+      "priority": 57,
+      "published": "2026-12-25"
     },
     {
       "slug": "qian-01",
@@ -874,11 +876,12 @@
       "not_before": null,
       "publish_by": null,
       "expires": null,
-      "status": "queued",
+      "status": "published",
       "priority": 101,
       "related_hint": [
         "qiuqian"
-      ]
+      ],
+      "published": "2026-12-25"
     },
     {
       "slug": "qian-02",
