@@ -1,11 +1,11 @@
 {
   "slug": "songshen-2027",
   "type": "festival",
-  "title": "2027 送神與接神：日期、時間習俗與供品",
-  "description": "送神在{{festival:sending_gods:lunar}}，這一輪是{{date:songshen:md}}；接神在{{date:jieshen:lunar}}，2027 年是{{date:jieshen:md}}。這裡整理送神、接神的由來、常見供品與金紙、時間上的習俗，以及各家做法不同的地方。",
+  "title": "2027 送神日是哪一天？送神接神日期、時間習俗與供品",
+  "description": "2027 年送神日是{{date:songshen:mdw}}，{{festival:sending_gods:lunar}}；接神是{{date:jieshen:mdw}}，{{date:jieshen:lunar}}。這裡整理送神與接神的由來、時間習俗、常見供品與金紙，以及各家做法不同的地方。",
   "published": "2026-11-30",
-  "updated": "2026-11-30",
-  "intro": "送神是{{festival:sending_gods:lunar}}，這一輪落在{{date:songshen}}；接神是{{date:jieshen:lunar}}，落在{{date:jieshen}}。民間相傳諸神在歲末返回天庭、年後再回人間，所以有「送神早、接神晚」的說法。各家時間與供品不同，以自家習慣為準。",
+  "updated": "2026-12-25",
+  "intro": "2027 年送神日是國曆{{date:songshen:mdw}}，也就是{{festival:sending_gods:lunar}}；接神是國曆{{date:jieshen:mdw}}，{{date:jieshen:lunar}}。民間相傳諸神在歲末返回天庭、年後再回人間，所以有「送神早、接神晚」的說法。各家時間與供品不同，以自家習慣為準。",
   "cta": { "scene": "calendar", "text": "打開參拜曆" },
   "dates": {
     "songshen": { "date": "2027-01-31", "festival": "sending_gods" },
@@ -65,10 +65,11 @@
     }
   ],
   "faq": [
+    { "q": "2027 年送神日是哪一天？", "a": "國曆{{date:songshen:mdw}}，也就是{{festival:sending_gods:lunar}}。接神則是國曆{{date:jieshen:mdw}}，{{date:jieshen:lunar}}。" },
     { "q": "送神可以晚上拜嗎？", "a": "傳統上偏好早一點送神，常在凌晨或清晨。如果時間真的不方便，建議和家裡長輩或常去的廟商量怎麼安排。" },
     { "q": "送神之後到接神之前，還可以拜拜嗎？", "a": "可以。除夕祭祖、春節到廟裡走春都很常見；很多廟宇過年期間照常開放，實際以廟方公告為準。" },
     { "q": "甲馬一定要燒嗎？", "a": "送神、接神燒甲馬、雲馬等神馬紙錢是常見的習俗，但各家不同，也有人只上香不燒紙。到廟裡拜時，請照廟方的規定，許多廟宇採集中焚燒或鼓勵減燒。" },
     { "q": "接神和接財神是同一件事嗎？", "a": "兩者目的不同：接神是迎回年前送走的家中諸神，迎財神著重求財。但日期與儀式可能重疊，迎財神有在{{date:jieshen:lunar}}的，也有在初五的習俗。" }
   ],
-  "related": ["dongzhi-2026", "an-taisui-2027"]
+  "related": ["weiya-2027", "lichun-2027", "chuxi-2027", "an-taisui-2027"]
 }

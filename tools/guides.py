@@ -336,7 +336,7 @@ def author_texts(page) -> dict:
 
 
 # ---------------------------------------------------------------- 頁面
-def related_pages(page, pages, n=4):
+def related_pages(page, pages, n=6):
     by = {p["slug"]: p for p in pages}
     out = []
     for s in page.get("related", []):
