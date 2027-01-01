@@ -1016,11 +1016,12 @@
       "not_before": null,
       "publish_by": null,
       "expires": null,
-      "status": "queued",
+      "status": "published",
       "priority": 108,
       "related_hint": [
         "qiuqian"
-      ]
+      ],
+      "published": "2027-01-01"
     },
     {
       "slug": "qian-09",
@@ -1035,11 +1036,12 @@
       "not_before": null,
       "publish_by": null,
       "expires": null,
-      "status": "queued",
+      "status": "published",
       "priority": 109,
       "related_hint": [
         "qiuqian"
-      ]
+      ],
+      "published": "2027-01-01"
     },
     {
       "slug": "qian-10",
@@ -1054,11 +1056,12 @@
       "not_before": null,
       "publish_by": null,
       "expires": null,
-      "status": "queued",
+      "status": "published",
       "priority": 110,
       "related_hint": [
         "qiuqian"
-      ]
+      ],
+      "published": "2027-01-01"
     },
     {
       "slug": "qian-11",
